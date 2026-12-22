@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    
+    <radialGradient id="aaf_bg" cx="50%" cy="46%" r="68%" fx="50%" fy="44%">
+      <stop offset="0%" stop-color="#1E5D3E"/>
+      <stop offset="50%" stop-color="#133D28"/>
+      <stop offset="100%" stop-color="#092115"/>
+    </radialGradient>
+    <linearGradient id="aaf_parch" x1="12%" y1="8%" x2="88%" y2="92%">
+      <stop offset="0%" stop-color="#F6ECD6" stop-opacity="0.86"/>
+      <stop offset="50%" stop-color="#D7C9A7" stop-opacity="0.64"/>
+      <stop offset="100%" stop-color="#B5A88A" stop-opacity="0.50"/>
+    </linearGradient>
+    <linearGradient id="aaf_parchRim" x1="12%" y1="5%" x2="88%" y2="95%">
+      <stop offset="0%" stop-color="#FFF9EB" stop-opacity="0.78"/>
+      <stop offset="48%" stop-color="#E5D6B5" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#FFF5DF" stop-opacity="0.48"/>
+    </linearGradient>
+    <linearGradient id="aaf_walnut" x1="16%" y1="8%" x2="84%" y2="92%">
+      <stop offset="0%" stop-color="#CFA782" stop-opacity="0.80"/>
+      <stop offset="50%" stop-color="#B28864" stop-opacity="0.76"/>
+      <stop offset="100%" stop-color="#8C6648" stop-opacity="0.74"/>
+    </linearGradient>
+    <linearGradient id="aaf_walnutRim" x1="10%" y1="8%" x2="90%" y2="92%">
+      <stop offset="0%" stop-color="#FAF0DC" stop-opacity="0.84"/>
+      <stop offset="38%" stop-color="#D8B98A" stop-opacity="0.34"/>
+      <stop offset="72%" stop-color="#7A5820" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#ECD4A6" stop-opacity="0.58"/>
+    </linearGradient>
+    <radialGradient id="aaf_glow" cx="44%" cy="40%" r="54%">
+      <stop offset="0%" stop-color="#F7E6CA" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#5C3F28" stop-opacity="0.06"/>
+    </radialGradient>
+    <linearGradient id="aaf_brass" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9A7437"/>
+      <stop offset="25%" stop-color="#E7CE9B"/>
+      <stop offset="52%" stop-color="#FFF2CE"/>
+      <stop offset="78%" stop-color="#C8A060"/>
+      <stop offset="100%" stop-color="#F2DDA8"/>
+    </linearGradient>
+    <filter id="aaf_backSh" x="-18%" y="-18%" width="136%" height="136%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#04110A" flood-opacity="0.54"/>
+    </filter>
+    <filter id="aaf_frontSh" x="-18%" y="-18%" width="136%" height="136%">
+      <feDropShadow dx="0" dy="10" stdDeviation="15" flood-color="#05140C" flood-opacity="0.38"/>
+    </filter>
+    <filter id="aaf_slitSh" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#05120A" flood-opacity="0.42"/>
+    </filter>
+    <mask id="aaf_miter" maskUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024">
+      <rect x="0" y="0" width="1024" height="1024" fill="white"/>
+      <g transform="rotate(-45 512 512)">
+        <rect x="486" y="484" width="600" height="56" rx="4" fill="black"/>
+      </g>
+    </mask>
+    <clipPath id="aaf_union">
+      <rect x="200" y="200" width="624" height="624" rx="44" transform="rotate(15 512 512)"/>
+      <rect x="200" y="200" width="624" height="624" rx="44" transform="rotate(-15 512 512)"/>
+    </clipPath>
+  </defs>
+  
+    
+    <g transform="translate(512,512) scale(0.7200) translate(-512,-512)">
+      <g mask="url(#aaf_miter)">
+        
+      <g filter="url(#aaf_backSh)">
+        <rect x="200" y="200" width="624" height="624" rx="44"
+              transform="rotate(15 512 512)"
+              fill="url(#aaf_parch)" stroke="url(#aaf_parchRim)" stroke-width="3.5"/>
+      </g>
+        
+      <g filter="url(#aaf_frontSh)">
+        <rect x="200" y="200" width="624" height="624" rx="44"
+              transform="rotate(-15 512 512)"
+              fill="url(#aaf_walnut)" stroke="url(#aaf_walnutRim)" stroke-width="4"/>
+        <rect x="200" y="200" width="624" height="624" rx="44"
+              transform="rotate(-15 512 512)"
+              fill="url(#aaf_glow)"/>
+      </g>
+      </g>
+      
+      <g clip-path="url(#aaf_union)">
+        <g transform="rotate(-45 512 512)" filter="url(#aaf_slitSh)">
+          <rect x="486" y="484" width="600" height="56" rx="4"
+                fill="none" stroke="url(#aaf_brass)" stroke-width="4.5"/>
+        </g>
+      </g>
+    </g>
+  
+</svg>

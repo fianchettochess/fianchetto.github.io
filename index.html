@@ -6,9 +6,16 @@
   <meta name="description" content="Fianchetto is a free, open-source chess study tool for iPhone, iPad, and Mac, with Android, Windows and Linux versions in development. Analyze with Stockfish, Maia, and Reckless, build your opening repertoire, drill tactics from your own games — all on-device." />
   <meta name="theme-color" content="#0F2E1D" />
   <meta property="og:title" content="Fianchetto — Chess study tool for iPhone, iPad &amp; Mac" />
-  <meta property="og:description" content="Three engines. Six piece sets. All on device." />
+  <meta property="og:description" content="Three engines. On-device analysis, repertoires, and personalized drills." />
   <meta property="og:type" content="website" />
-  <meta property="og:image" content="assets/icon-512.png" />
+  <meta property="og:image" content="https://fianchettochess.app/assets/og-card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Fianchetto — Chess study tool for iPhone, iPad &amp; Mac" />
+  <meta name="twitter:description" content="Three engines. On-device analysis, repertoires, and personalized drills." />
+  <meta name="twitter:image" content="https://fianchettochess.app/assets/og-card.png" />
+  <link rel="icon" type="image/svg+xml" href="assets/icon.svg" />
   <link rel="icon" type="image/png" sizes="32x32" href="assets/icon-32.png" />
   <link rel="icon" type="image/png" sizes="64x64" href="assets/icon-64.png" />
   <link rel="apple-touch-icon" href="assets/icon-512.png" />
@@ -74,10 +81,10 @@
         <span class="study-cover-badge-sep"></span>
         <span class="study-cover-badge">Free software</span>
         <span class="study-cover-badge-sep"></span>
-        <span class="study-cover-badge">v&thinsp;0.20</span>
+        <span class="study-cover-badge">Pre&#8209;release</span>
       </div>
       <img class="study-cover-wordmark"
-           src="assets/wordmark.png"
+           src="assets/wordmark.svg"
            alt="Fianchetto"
            width="2202" height="702" />
       <p class="study-cover-headline">
@@ -96,89 +103,103 @@
       </div>
     </div>
 
-    <!-- Right: ornate board, Inkwell pieces -->
+    <!-- Right: ornate board, Catalan Fianchetto (Bg2), Inkwell pieces -->
     <div class="study-cover-right">
       <div class="ornate-board" aria-hidden="true">
-        <div class="chess-grid">
-          <!-- Rank 8: a8–h8 -->
-          <!-- a8=lt -->  <div class="csq csq-lt"><img src="assets/pieces/bR.svg" alt=""></div>
-          <!-- b8=dk -->  <div class="csq csq-dk"></div>
-          <!-- c8=lt -->  <div class="csq csq-lt"><img src="assets/pieces/bB.svg" alt=""></div>
-          <!-- d8=dk -->  <div class="csq csq-dk"><img src="assets/pieces/bQ.svg" alt=""></div>
-          <!-- e8=lt -->  <div class="csq csq-lt"><img src="assets/pieces/bK.svg" alt=""></div>
-          <!-- f8=dk -->  <div class="csq csq-dk"><img src="assets/pieces/bB.svg" alt=""></div>
-          <!-- g8=lt -->  <div class="csq csq-lt"></div>
-          <!-- h8=dk -->  <div class="csq csq-dk"><img src="assets/pieces/bR.svg" alt=""></div>
-          <!-- Rank 7: a7–h7 -->
-          <!-- a7=dk -->  <div class="csq csq-dk"></div>
-          <!-- b7=lt -->  <div class="csq csq-lt"><img src="assets/pieces/bP.svg" alt=""></div>
-          <!-- c7=dk -->  <div class="csq csq-dk"><img src="assets/pieces/bP.svg" alt=""></div>
-          <!-- d7=lt -->  <div class="csq csq-lt"><img src="assets/pieces/bP.svg" alt=""></div>
-          <!-- e7=dk -->  <div class="csq csq-dk"></div>
-          <!-- f7=lt -->  <div class="csq csq-lt"><img src="assets/pieces/bP.svg" alt=""></div>
-          <!-- g7=dk -->  <div class="csq csq-dk"><img src="assets/pieces/bP.svg" alt=""></div>
-          <!-- h7=lt -->  <div class="csq csq-lt"><img src="assets/pieces/bP.svg" alt=""></div>
-          <!-- Rank 6: a6–h6 -->
-          <!-- a6=lt -->  <div class="csq csq-lt"><img src="assets/pieces/bP.svg" alt=""></div>
-          <!-- b6=dk -->  <div class="csq csq-dk"></div>
-          <!-- c6=lt -->  <div class="csq csq-lt"><img src="assets/pieces/bN.svg" alt=""></div>
-          <!-- d6=dk -->  <div class="csq csq-dk"></div>
-          <!-- e6=lt -->  <div class="csq csq-lt"></div>
-          <!-- f6=dk -->  <div class="csq csq-dk"><img src="assets/pieces/bN.svg" alt=""></div>
-          <!-- g6=lt -->  <div class="csq csq-lt"></div>
-          <!-- h6=dk -->  <div class="csq csq-dk"></div>
-          <!-- Rank 5: a5–h5 -->
-          <!-- a5=dk -->  <div class="csq csq-dk"></div>
-          <!-- b5=lt -->  <div class="csq csq-lt"></div>
-          <!-- c5=dk -->  <div class="csq csq-dk"></div>
-          <!-- d5=lt -->  <div class="csq csq-lt"></div>
-          <!-- e5=dk -->  <div class="csq csq-dk"><img src="assets/pieces/bP.svg" alt=""></div>
-          <!-- f5=lt -->  <div class="csq csq-lt"></div>
-          <!-- g5=dk -->  <div class="csq csq-dk"></div>
-          <!-- h5=lt -->  <div class="csq csq-lt"></div>
-          <!-- Rank 4: a4–h4 -->
-          <!-- a4=lt -->  <div class="csq csq-lt"><img src="assets/pieces/wB.svg" alt=""></div>
-          <!-- b4=dk -->  <div class="csq csq-dk"></div>
-          <!-- c4=lt -->  <div class="csq csq-lt"></div>
-          <!-- d4=dk -->  <div class="csq csq-dk"></div>
-          <!-- e4=lt -->  <div class="csq csq-lt"><img src="assets/pieces/wP.svg" alt=""></div>
-          <!-- f4=dk -->  <div class="csq csq-dk"></div>
-          <!-- g4=lt -->  <div class="csq csq-lt"></div>
-          <!-- h4=dk -->  <div class="csq csq-dk"></div>
-          <!-- Rank 3: a3–h3 -->
-          <!-- a3=dk -->  <div class="csq csq-dk"></div>
-          <!-- b3=lt -->  <div class="csq csq-lt"></div>
-          <!-- c3=dk -->  <div class="csq csq-dk"></div>
-          <!-- d3=lt -->  <div class="csq csq-lt"></div>
-          <!-- e3=dk -->  <div class="csq csq-dk"></div>
-          <!-- f3=lt -->  <div class="csq csq-lt"><img src="assets/pieces/wN.svg" alt=""></div>
-          <!-- g3=dk -->  <div class="csq csq-dk"></div>
-          <!-- h3=lt -->  <div class="csq csq-lt"></div>
-          <!-- Rank 2: a2–h2 -->
-          <!-- a2=lt -->  <div class="csq csq-lt"><img src="assets/pieces/wP.svg" alt=""></div>
-          <!-- b2=dk -->  <div class="csq csq-dk"><img src="assets/pieces/wP.svg" alt=""></div>
-          <!-- c2=lt -->  <div class="csq csq-lt"><img src="assets/pieces/wP.svg" alt=""></div>
-          <!-- d2=dk -->  <div class="csq csq-dk"><img src="assets/pieces/wP.svg" alt=""></div>
-          <!-- e2=lt -->  <div class="csq csq-lt"></div>
-          <!-- f2=dk -->  <div class="csq csq-dk"><img src="assets/pieces/wP.svg" alt=""></div>
-          <!-- g2=lt -->  <div class="csq csq-lt"><img src="assets/pieces/wP.svg" alt=""></div>
-          <!-- h2=dk -->  <div class="csq csq-dk"><img src="assets/pieces/wP.svg" alt=""></div>
-          <!-- Rank 1: a1–h1 -->
-          <!-- a1=dk -->  <div class="csq csq-dk"><img src="assets/pieces/wR.svg" alt=""></div>
-          <!-- b1=lt -->  <div class="csq csq-lt"><img src="assets/pieces/wN.svg" alt=""></div>
-          <!-- c1=dk -->  <div class="csq csq-dk"></div>
-          <!-- d1=lt -->  <div class="csq csq-lt"><img src="assets/pieces/wQ.svg" alt=""></div>
-          <!-- e1=dk -->  <div class="csq csq-dk"><img src="assets/pieces/wK.svg" alt=""></div>
-          <!-- f1=lt -->  <div class="csq csq-lt"><img src="assets/pieces/wB.svg" alt=""></div>
-          <!-- g1=dk -->  <div class="csq csq-dk"></div>
-          <!-- h1=lt -->  <div class="csq csq-lt"><img src="assets/pieces/wR.svg" alt=""></div>
+        <div class="chess-grid-stage">
+          <div class="chess-grid">
+            <!-- Catalan Opening: 1.d4 Nf6 2.c4 e6 3.g3 d5 4.Bg2 Be7 5.Nf3 O-O 6.O-O -->
+            <!-- Rank 8: a8–h8 -->
+            <div class="csq csq-lt"><img src="assets/pieces/bR.svg" alt=""></div>
+            <div class="csq csq-dk"><img src="assets/pieces/bN.svg" alt=""></div>
+            <div class="csq csq-lt"><img src="assets/pieces/bB.svg" alt=""></div>
+            <div class="csq csq-dk"><img src="assets/pieces/bQ.svg" alt=""></div>
+            <div class="csq csq-lt"></div>
+            <div class="csq csq-dk"><img src="assets/pieces/bR.svg" alt=""></div>
+            <div class="csq csq-lt"><img src="assets/pieces/bK.svg" alt=""></div>
+            <div class="csq csq-dk"></div>
+            <!-- Rank 7: a7–h7 -->
+            <div class="csq csq-dk"><img src="assets/pieces/bP.svg" alt=""></div>
+            <div class="csq csq-lt"><img src="assets/pieces/bP.svg" alt=""></div>
+            <div class="csq csq-dk"><img src="assets/pieces/bP.svg" alt=""></div>
+            <div class="csq csq-lt"></div>
+            <div class="csq csq-dk"><img src="assets/pieces/bB.svg" alt=""></div>
+            <div class="csq csq-lt"><img src="assets/pieces/bP.svg" alt=""></div>
+            <div class="csq csq-dk"><img src="assets/pieces/bP.svg" alt=""></div>
+            <div class="csq csq-lt"><img src="assets/pieces/bP.svg" alt=""></div>
+            <!-- Rank 6: a6–h6 -->
+            <div class="csq csq-lt"></div>
+            <div class="csq csq-dk"></div>
+            <div class="csq csq-lt"></div>
+            <div class="csq csq-dk"></div>
+            <div class="csq csq-lt"><img src="assets/pieces/bP.svg" alt=""></div>
+            <div class="csq csq-dk"><img src="assets/pieces/bN.svg" alt=""></div>
+            <div class="csq csq-lt"></div>
+            <div class="csq csq-dk"></div>
+            <!-- Rank 5: a5–h5 -->
+            <div class="csq csq-dk"></div>
+            <div class="csq csq-lt"></div>
+            <div class="csq csq-dk"></div>
+            <div class="csq csq-lt"><img src="assets/pieces/bP.svg" alt=""></div>
+            <div class="csq csq-dk"></div>
+            <div class="csq csq-lt"></div>
+            <div class="csq csq-dk"></div>
+            <div class="csq csq-lt"></div>
+            <!-- Rank 4: a4–h4 -->
+            <div class="csq csq-lt"></div>
+            <div class="csq csq-dk"></div>
+            <div class="csq csq-lt"><img src="assets/pieces/wP.svg" alt=""></div>
+            <div class="csq csq-dk"><img src="assets/pieces/wP.svg" alt=""></div>
+            <div class="csq csq-lt"></div>
+            <div class="csq csq-dk"></div>
+            <div class="csq csq-lt"></div>
+            <div class="csq csq-dk"></div>
+            <!-- Rank 3: a3–h3 -->
+            <div class="csq csq-dk"></div>
+            <div class="csq csq-lt"></div>
+            <div class="csq csq-dk"></div>
+            <div class="csq csq-lt"></div>
+            <div class="csq csq-dk"></div>
+            <div class="csq csq-lt"><img src="assets/pieces/wN.svg" alt=""></div>
+            <div class="csq csq-dk"><img src="assets/pieces/wP.svg" alt=""></div>
+            <div class="csq csq-lt"></div>
+            <!-- Rank 2: a2–h2 (g2 fianchettoed bishop) -->
+            <div class="csq csq-lt"><img src="assets/pieces/wP.svg" alt=""></div>
+            <div class="csq csq-dk"><img src="assets/pieces/wP.svg" alt=""></div>
+            <div class="csq csq-lt"></div>
+            <div class="csq csq-dk"></div>
+            <div class="csq csq-lt"><img src="assets/pieces/wP.svg" alt=""></div>
+            <div class="csq csq-dk"><img src="assets/pieces/wP.svg" alt=""></div>
+            <div class="csq csq-lt csq-fianchetto"><img src="assets/pieces/wB.svg" alt=""></div>
+            <div class="csq csq-dk"><img src="assets/pieces/wP.svg" alt=""></div>
+            <!-- Rank 1: a1–h1 -->
+            <div class="csq csq-dk"><img src="assets/pieces/wR.svg" alt=""></div>
+            <div class="csq csq-lt"><img src="assets/pieces/wN.svg" alt=""></div>
+            <div class="csq csq-dk"><img src="assets/pieces/wB.svg" alt=""></div>
+            <div class="csq csq-lt"><img src="assets/pieces/wQ.svg" alt=""></div>
+            <div class="csq csq-dk"></div>
+            <div class="csq csq-lt"><img src="assets/pieces/wR.svg" alt=""></div>
+            <div class="csq csq-dk"><img src="assets/pieces/wK.svg" alt=""></div>
+            <div class="csq csq-lt"></div>
+          </div>
+          <!-- Subtle antique-brass long-diagonal sightline from g2 along the Catalan diagonal -->
+          <svg class="fianchetto-diagonal" viewBox="0 0 800 800" preserveAspectRatio="none">
+            <defs>
+              <linearGradient id="fianchettoRay" x1="100%" y1="100%" x2="0%" y2="0%">
+                <stop offset="0%" stop-color="#1E5C3A" stop-opacity="0.55"/>
+                <stop offset="52%" stop-color="#7A5820" stop-opacity="0.48"/>
+                <stop offset="100%" stop-color="#D8B98A" stop-opacity="0.10"/>
+              </linearGradient>
+            </defs>
+            <line x1="650" y1="650" x2="72" y2="72" stroke="url(#fianchettoRay)" stroke-width="10" stroke-linecap="round" stroke-dasharray="16 14"/>
+          </svg>
         </div>
         <div class="board-coord-files">
           <span>a</span><span>b</span><span>c</span><span>d</span>
           <span>e</span><span>f</span><span>g</span><span>h</span>
         </div>
       </div>
-      <p class="study-board-caption">Ruy Lopez · After 4…Nf6 · Inkwell piece set</p>
+      <p class="study-board-caption">Catalan Opening · 6. O‑O · Bishop fianchettoed on g2 · Inkwell piece set</p>
     </div>
 
   </div>
@@ -193,9 +214,10 @@
     <span class="study-platform-item">Android <strong>In development</strong></span>
     <span class="study-platform-item">Windows <strong>In development</strong></span>
     <span class="study-platform-item">Linux <strong>In development</strong></span>
-    <span class="study-platform-item">iCloud Sync</span>
+    <span class="study-platform-item">iCloud &amp; Local LAN Sync</span>
+    <span class="study-platform-item">Chess960</span>
     <span class="study-platform-item">All analysis on‑device</span>
-    <span class="study-platform-item">Version 0.20.x · Pre‑release</span>
+    <span class="study-platform-item">Shared Swift Core · FianchettoKit</span>
   </div>
 </div>
 
@@ -524,7 +546,7 @@
         <li>Pre-release — not yet in app stores</li>
         <li>Free software under GPL-3.0</li>
         <li>No account required</li>
-        <li>Version 0.20.x</li>
+        <li>Apple, Android, Windows &amp; Linux</li>
       </ul>
     </div>
   </div>
