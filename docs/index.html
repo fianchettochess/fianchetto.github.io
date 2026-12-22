@@ -24,7 +24,7 @@
 <!-- ─── Nav ─────────────────────────────────────────────────────── -->
 <nav class="site-nav">
   <a class="nav-brand" href="/">
-    <img class="nav-icon" src="/assets/icon-64.png" alt="" width="36" height="36" />
+    <img class="nav-icon" src="/assets/icon-64.png?v=2" alt="" width="36" height="36" />
     <span>Fianchetto</span>
   </a>
   <div class="nav-links">
@@ -99,14 +99,14 @@
         <span class="study-section-num">§</span>
         <div class="study-sidebar-title">The Packages</div>
         <div class="study-sidebar-rule"></div>
-        <p class="study-sidebar-meta">Each package is versioned, tested and released on its own, and carries its own licence.</p>
+        <p class="study-sidebar-meta">Each package is versioned, tested, and released on its own, with its own license.</p>
       </div>
       <div>
-        <h2 class="study-section-title">Four packages, four jobs.</h2>
+        <h2 class="study-section-title">Four packages, four clear jobs.</h2>
 
         <blockquote class="pull-quote">
-          The app is the last layer. Everything underneath it stands on its own.
-          <cite>ChessCore, BoardKit, SwiftStockfish, SwiftReckless</cite>
+          The app is the last layer. Everything underneath stands on its own.
+          <cite>ChessCore · BoardKit · SwiftStockfish · SwiftReckless</cite>
         </blockquote>
 
         <div class="study-docs-grid">
@@ -114,9 +114,9 @@
           <div class="study-engine-entry" id="chesscore">
             <span class="study-engine-badge badge-sf">ChessCore</span>
             <h3 class="study-engine-title">The Rules of Chess</h3>
-            <p class="study-engine-body">A portable, Foundation-only chess core: move generation, FEN, SAN/UCI, PGN, an opening book, and a UCI engine-protocol seam. No engine, no UI, no platform dependencies.</p>
+            <p class="study-engine-body">A portable, Foundation-only chess core: standard chess and Chess960 move generation, FEN, SAN/UCI, PGN, an opening book, and a UCI protocol seam. No engine, no UI, no platform dependencies.</p>
             <ul class="study-engine-specs">
-              <li><strong>Licence:</strong> MIT</li>
+              <li><strong>License:</strong> MIT</li>
               <li><strong>Depends on:</strong> Foundation only</li>
             </ul>
             <a class="study-engine-link" href="/docs/chesscore/">Read the docs &rarr;</a>
@@ -125,9 +125,9 @@
           <div class="study-engine-entry" id="boardkit">
             <span class="study-engine-badge badge-maia">BoardKit</span>
             <h3 class="study-engine-title">Physical Boards</h3>
-            <p class="study-engine-body">The adapter seam between Bluetooth chess boards and an engine or kernel stack — with a board emulator and a replay harness, so board support can be developed and tested without the hardware in hand.</p>
+            <p class="study-engine-body">The adapter seam between Bluetooth chessboards and a chess core — with a board emulator and a replay harness so board support can be tested without hardware on the desk.</p>
             <ul class="study-engine-specs">
-              <li><strong>Licence:</strong> MIT</li>
+              <li><strong>License:</strong> MIT</li>
               <li><strong>Boards:</strong> Square Off Pro, Chessnut, ChessUp&nbsp;2, Millennium eONE</li>
             </ul>
             <a class="study-engine-link" href="/docs/boardkit/">Read the docs &rarr;</a>
@@ -136,9 +136,9 @@
           <div class="study-engine-entry" id="swiftstockfish">
             <span class="study-engine-badge badge-sf">SwiftStockfish</span>
             <h3 class="study-engine-title">Stockfish, as a Package</h3>
-            <p class="study-engine-body">A Swift Package Manager wrapper around Stockfish 19: a clean UCI engine API and a version-aware NNUE network loader. Prebuilt multi-architecture binary on Apple platforms; compiled from source on Linux, Windows and Android.</p>
+            <p class="study-engine-body">A Swift Package Manager wrapper around Stockfish 19 with a clean UCI API and a version-aware NNUE loader. Ships a prebuilt multi-architecture binary on Apple platforms and builds from source on Linux, Windows, and Android.</p>
             <ul class="study-engine-specs">
-              <li><strong>Licence:</strong> GPL-3.0 (it ships Stockfish)</li>
+              <li><strong>License:</strong> GPL-3.0 (ships Stockfish)</li>
               <li><strong>Engine:</strong> Stockfish 19</li>
             </ul>
             <a class="study-engine-link" href="/docs/swiftstockfish/">Read the docs &rarr;</a>
@@ -147,9 +147,9 @@
           <div class="study-engine-entry" id="swiftreckless">
             <span class="study-engine-badge badge-reck">SwiftReckless</span>
             <h3 class="study-engine-title">Reckless, as a Package</h3>
-            <p class="study-engine-body">A Swift Package Manager wrapper around the Reckless engine, run in-process through a C FFI bridge, with its neural network loaded at runtime rather than embedded.</p>
+            <p class="study-engine-body">A Swift Package Manager wrapper around the Reckless chess engine, running in-process through a C FFI bridge with its neural network loaded at runtime.</p>
             <ul class="study-engine-specs">
-              <li><strong>Licence:</strong> AGPL-3.0 (it wraps Reckless)</li>
+              <li><strong>License:</strong> AGPL-3.0 (wraps Reckless)</li>
               <li><strong>Engine:</strong> Reckless, in Rust</li>
             </ul>
             <a class="study-engine-link" href="/docs/swiftreckless/">Read the docs &rarr;</a>
@@ -166,7 +166,7 @@
 <footer>
   <div class="footer-top">
     <div class="footer-brand">
-      <img class="nav-icon" src="/assets/icon-32.png" alt="" width="28" height="28" />
+      <img class="nav-icon" src="/assets/icon-32.png?v=2" alt="" width="28" height="28" />
       <span>© 2026 Jared Brewer · GPL-3.0</span>
     </div>
     <div class="footer-links">
@@ -177,7 +177,7 @@
     </div>
   </div>
   <div class="footer-fine">
-    <p>Each package is licensed independently, and its own documentation is authoritative: ChessCore and BoardKit under the MIT licence, SwiftStockfish under GPL-3.0 (it ships and links <a href="https://stockfishchess.org" rel="external">Stockfish</a>), and SwiftReckless under AGPL-3.0 (it wraps <a href="https://github.com/codedeliveryservice/Reckless" rel="external">Reckless</a>, by Arseniy Surkov).</p>
+    <p>Each package is licensed independently, and its own documentation is authoritative: ChessCore and BoardKit under the MIT license, SwiftStockfish under GPL-3.0 (it ships and links <a href="https://stockfishchess.org" rel="external">Stockfish</a>), and SwiftReckless under AGPL-3.0 (it wraps <a href="https://github.com/codedeliveryservice/Reckless" rel="external">Reckless</a>, by Arseniy Surkov).</p>
   </div>
 </footer>
 

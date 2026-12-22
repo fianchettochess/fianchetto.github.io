@@ -23,14 +23,15 @@
 <!-- ─── Nav ─────────────────────────────────────────────────────── -->
 <nav class="site-nav">
   <a class="nav-brand" href="/">
-    <img class="nav-icon" src="/assets/icon-64.png" alt="" width="36" height="36" />
+    <img class="nav-icon" src="/assets/icon-64.png?v=2" alt="" width="36" height="36" />
     <span>Fianchetto</span>
   </a>
   <div class="nav-links">
-    <a href="/#features">Features</a>
     <a href="/#engines">Engines</a>
+    <a href="/#features">Features</a>
     <a href="/#import">Import</a>
     <a href="/privacy.html" aria-current="page">Privacy</a>
+    <a href="/docs/">Docs</a>
     <a href="mailto:support@fianchettochess.app?subject=Fianchetto%20updates" class="btn btn-primary">Follow along</a>
   </div>
 </nav>
@@ -38,7 +39,7 @@
 <main class="page">
 
   <h1>Privacy Policy</h1>
-  <p class="meta">Effective date: July 3, 2026 · Applies to the Fianchetto app for macOS, iOS, iPadOS, and Android, and to this website.</p>
+  <p class="meta">Effective date: December 22, 2026 · Applies to Fianchetto on macOS, iOS, iPadOS, Android, Windows, and Linux, and to this website.</p>
 
   <div class="summary-card">
     <h2>The short version</h2>
@@ -53,7 +54,13 @@
 
   <h2>Data stored on your device</h2>
   <p>Fianchetto stores your chess library locally: game collections and games with annotations, opening repertoires, personal traps, tactics and training progress (ratings, spaced-repetition state, drill history), cached analysis results, and your app preferences.</p>
-  <p>On Apple platforms this lives in the app's private database and settings. On Android it lives in app-private files and preferences. No other app can read this data through Fianchetto.</p>
+  <p>On every platform, your library lives in app-private storage (an on-device SQLite database and local preferences). No other app can read this data through Fianchetto.</p>
+
+  <h2>Local Wi‑Fi sync</h2>
+  <p>You can optionally pair two of your own devices (across Apple, Windows, Android, or Linux) to sync your library directly over your local Wi‑Fi network. Pairing uses an encrypted Noise channel established on your local network; your games and progress travel straight from one device to the other and never leave your LAN or pass through any server.</p>
+
+  <h2>Nearby Play (Bluetooth)</h2>
+  <p>Nearby Play lets two players in the same room play or watch a game directly over Bluetooth Low Energy with no internet connection. Only the display name you choose and your moves are exchanged with the nearby device; nothing is sent online.</p>
 
   <h2>iCloud sync (Apple platforms)</h2>
   <p>On iOS, iPadOS, and macOS, Fianchetto uses Apple's iCloud to keep your data in sync across your own devices, always within your own Apple&nbsp;ID:</p>
@@ -78,6 +85,9 @@
 
   <h3>Lichess endgame tablebase</h3>
   <p>For positions with 7 or fewer pieces, the app can query the Lichess tablebase at <code>tablebase.lichess.ovh</code>, sending <strong>only the position (FEN)</strong> — never a username or token. In the Analysis view this is <em>off by default</em> and probes only after you turn it on. In the Endgame trainer, tablebase lookups happen automatically when you start a drill, to verify the position; if the network is unavailable, the app falls back to on-device Stockfish.</p>
+
+  <h3>Optional Lichess cloud evaluation</h3>
+  <p>Live cloud evaluation is <em>off by default</em>. If you choose to enable it, the app sends <strong>only the current standard board position (FEN)</strong> and requested line count to <code>lichess.org/api/cloud-eval</code> to display cached Lichess hints alongside your local engine. Cloud hints are never written into your saved games or library.</p>
 
   <h3>Sharing a Lichess link into the app (iOS)</h3>
   <p>If you share a lichess.org game link into Fianchetto, the share extension fetches that game's PGN from <code>lichess.org</code> using <strong>only the game ID from the link</strong>, always anonymously (the extension never has access to your token). Chess.com links are not supported and are rejected with an error.</p>
@@ -149,11 +159,12 @@
 <footer>
   <div class="footer-top">
     <div class="footer-brand">
-      <img class="nav-icon" src="/assets/icon-32.png" alt="" width="28" height="28" />
+      <img class="nav-icon" src="/assets/icon-32.png?v=2" alt="" width="28" height="28" />
       <span>© 2026 Jared Brewer · GPL-3.0</span>
     </div>
     <div class="footer-links">
       <a href="/">Home</a>
+      <a href="/docs/">Docs</a>
       <a href="/privacy.html">Privacy Policy</a>
       <a href="mailto:support@fianchettochess.app">support@fianchettochess.app</a>
     </div>
