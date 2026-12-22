@@ -15,13 +15,13 @@
   <meta name="twitter:title" content="Fianchetto — Chess study tool for iPhone, iPad &amp; Mac" />
   <meta name="twitter:description" content="Three engines. On-device analysis, repertoires, and personalized drills." />
   <meta name="twitter:image" content="https://fianchettochess.app/assets/og-card.png" />
-  <link rel="icon" type="image/svg+xml" href="assets/icon.svg" />
-  <link rel="icon" type="image/png" sizes="32x32" href="assets/icon-32.png" />
-  <link rel="icon" type="image/png" sizes="64x64" href="assets/icon-64.png" />
-  <link rel="apple-touch-icon" href="assets/icon-512.png" />
+  <link rel="icon" type="image/svg+xml" href="assets/icon.svg?v=2" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icon-32.png?v=2" />
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/icon-64.png?v=2" />
+  <link rel="apple-touch-icon" href="assets/icon-512.png?v=2" />
   <link rel="stylesheet" href="styles.css" />
   <link rel="stylesheet" href="assets/fonts/fonts.css" />
-  <link rel="stylesheet" href="study.css" />
+  <link rel="stylesheet" href="study.css?v=2" />
   <title>Fianchetto — Chess Study for iPhone, iPad &amp; Mac</title>
 </head>
 <body>
@@ -29,7 +29,7 @@
 <!-- ─── Nav ─────────────────────────────────────────────────────── -->
 <nav class="site-nav">
   <a class="nav-brand" href="/">
-    <img class="nav-icon" src="assets/icon-64.png" alt="" width="36" height="36" />
+    <img class="nav-icon" src="assets/icon-64.png?v=2" alt="" width="36" height="36" />
     <span>Fianchetto</span>
   </a>
   <div class="nav-links">
@@ -84,7 +84,7 @@
         <span class="study-cover-badge">Pre&#8209;release</span>
       </div>
       <img class="study-cover-wordmark"
-           src="assets/wordmark.svg"
+           src="assets/wordmark.svg?v=2"
            alt="Fianchetto"
            width="2202" height="702" />
       <p class="study-cover-headline">
@@ -106,7 +106,7 @@
     <!-- Right: ornate board, Catalan Fianchetto (Bg2), Inkwell pieces -->
     <div class="study-cover-right">
       <div class="ornate-board" aria-hidden="true">
-        <div class="chess-grid-stage">
+        <div class="chess-grid-stage" style="position:relative;width:100%;">
           <div class="chess-grid">
             <!-- Catalan Opening: 1.d4 Nf6 2.c4 e6 3.g3 d5 4.Bg2 Be7 5.Nf3 O-O 6.O-O -->
             <!-- Rank 8: a8–h8 -->
@@ -183,7 +183,8 @@
             <div class="csq csq-lt"></div>
           </div>
           <!-- Subtle antique-brass long-diagonal sightline from g2 along the Catalan diagonal -->
-          <svg class="fianchetto-diagonal" viewBox="0 0 800 800" preserveAspectRatio="none">
+          <svg class="fianchetto-diagonal" viewBox="0 0 800 800" preserveAspectRatio="none"
+               style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1;">
             <defs>
               <linearGradient id="fianchettoRay" x1="100%" y1="100%" x2="0%" y2="0%">
                 <stop offset="0%" stop-color="#1E5C3A" stop-opacity="0.55"/>
@@ -530,7 +531,7 @@
 <section class="study-colophon" id="contact">
   <div class="study-colophon-inner">
     <div>
-      <img class="study-colophon-icon" src="assets/icon-512.png" alt="" width="52" height="52" />
+      <img class="study-colophon-icon" src="assets/icon-512.png?v=2" alt="" width="52" height="52" />
       <h2 class="study-colophon-headline">Ready to improve<br>your game?</h2>
       <p class="study-colophon-body">Fianchetto is in active development and not yet in app stores. This site will be updated when it ships — in the meantime, questions and interest are welcome.</p>
       <div class="study-colophon-ctas">
@@ -556,7 +557,7 @@
 <footer>
   <div class="footer-top">
     <div class="footer-brand">
-      <img class="nav-icon" src="assets/icon-32.png" alt="" width="28" height="28" />
+      <img class="nav-icon" src="assets/icon-32.png?v=2" alt="" width="28" height="28" />
       <span>© 2026 Jared Brewer · GPL-3.0</span>
     </div>
     <div class="footer-links">
