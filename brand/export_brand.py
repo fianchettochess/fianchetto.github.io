@@ -759,7 +759,9 @@ def main() -> None:
         repo_path = CHESS_ROOT / folder
         if not repo_path.exists():
             continue
-        banner_dir = repo_path / "docs" / "brand"
+        entries = set(os.listdir(repo_path))
+        docs_name = "Docs" if "Docs" in entries and "docs" not in entries else "docs"
+        banner_dir = repo_path / docs_name / "brand"
         banner_dir.mkdir(parents=True, exist_ok=True)
         light_svg = make_repo_banner_svg(title, subtitle, category, "light", is_face, face_label)
         dark_svg = make_repo_banner_svg(title, subtitle, category, "dark", is_face, face_label)
