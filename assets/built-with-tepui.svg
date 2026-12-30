@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="20" viewBox="0 0 136 20" role="img" aria-label="Built with TepUI">
+  <title>Built with TepUI</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b6a86"/>
+      <stop offset=".45" stop-color="#e2795c"/>
+      <stop offset="1" stop-color="#f6c573"/>
+    </linearGradient>
+    <linearGradient id="dusk" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ee9462"/>
+      <stop offset="1" stop-color="#f6c573"/>
+    </linearGradient>
+    <clipPath id="badge"><rect width="136" height="20" rx="4"/></clipPath>
+    <clipPath id="tile"><rect x="5" y="3" width="14" height="14" rx="3"/></clipPath>
+  </defs>
+  <g clip-path="url(#badge)">
+    <path fill="#14262f" d="M0 0h85v20H0z"/>
+    <path fill="url(#dusk)" d="M85 0h51v20H85z"/>
+  </g>
+  <g clip-path="url(#tile)">
+    <path fill="url(#sky)" d="M5 3h14v14H5z"/>
+    <path fill="#14262f" d="M4 17l3.4-6.2h8.2L20 17zM7.5 4.8l2.2 1.3 2.3.1-2 .8.5 1.9-1.5-1.6-1.7-.1.9-.7z"/>
+    <path fill="#8a5a3c" d="M12.6 10.8h3L20 17h-5.6z"/>
+    <path fill="#fbeeda" d="M4 15.2c3-1.6 5 .6 8-.2s5-1.4 8-.6V18H4z"/>
+  </g>
+  <g font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="11">
+    <text x="25" y="14" fill="#fff" textLength="53">built with</text>
+    <text x="92" y="14" fill="#14262f" font-weight="bold" textLength="37">TepUI</text>
+  </g>
+</svg>
