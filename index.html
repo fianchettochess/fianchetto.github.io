@@ -257,7 +257,7 @@
             <p class="study-engine-body">Trained on human games, Maia predicts the moves people actually play at your rating. Spar against a realistic opponent or spot which moves in your repertoire feel natural — and which ones are easy to forget.</p>
             <ul class="study-engine-specs">
               <li><strong>Elo range:</strong> 600 – 2600</li>
-              <li><strong>Runtime:</strong> Core ML (Apple) · ONNX (Windows &amp; Android)</li>
+              <li><strong>Runtime:</strong> Core ML (Apple) · ONNX (Windows, Android &amp; Linux)</li>
               <li><strong>Role:</strong> Human move prediction &amp; sparring</li>
             </ul>
             <a class="study-engine-link" href="https://maiachess.com" rel="external">maiachess.com &rarr;</a>
@@ -337,7 +337,7 @@
           <div class="study-feature-entry">
             <span class="study-feature-num">09</span>
             <h3 class="study-feature-title">Native Everywhere</h3>
-            <p class="study-feature-body">Every platform shares one Swift core (<code>FianchettoKit</code>) while drawing with its own native UI—SwiftUI on Apple, WinUI 3 on Windows, SkipFuse on Android, and GTK 4 on Linux—with keyboard shortcuts, voice moves, and screen-reader support.</p>
+            <p class="study-feature-body">All six platforms share one Swift core (<code>FianchettoKit</code>) and one SwiftUI app codebase powered by <a href="https://github.com/vindhyadatascience/TepUI" rel="external">TepUI</a>, rendering natively with SwiftUI on Apple, Jetpack Compose on Android, WinUI 3 on Windows, and GTK 4 / libadwaita on Linux—with keyboard shortcuts, voice moves, and screen-reader support.</p>
           </div>
         </div>
       </div>
@@ -453,8 +453,8 @@
           </div>
         </div>
 
-        <p style="margin-top:2rem;">Every version of Fianchetto runs the same Swift core (<code>FianchettoKit</code>), so annotations, drill schedules, repertoires, stats, and backups behave the same everywhere — and your library syncs cleanly between devices over local Wi‑Fi.</p>
-        <p>The Apple apps (macOS, iPadOS, iOS) lead the way, with Windows (WinUI 3), Android (SkipFuse), and Linux (GTK 4) actively closing in on full parity — including all three engines, training drills, repertoires, and Bluetooth chessboards.</p>
+        <p style="margin-top:2rem;">Every version of Fianchetto runs the same Swift core (<code>FianchettoKit</code>) and shared SwiftUI codebase via <a href="https://github.com/vindhyadatascience/TepUI" rel="external">TepUI</a>, so annotations, drill schedules, repertoires, stats, and backups behave the same everywhere — and your library syncs cleanly between devices over local Wi‑Fi.</p>
+        <p>The Apple apps (macOS, iPadOS, iOS) lead the way, with Windows (WinUI 3), Android (Jetpack Compose), and Linux (GTK 4 / libadwaita) built from the same SwiftUI views and actively closing in on full parity — including all three engines, training drills, repertoires, and Bluetooth chessboards.</p>
         <p>A handful of platform services stay Apple-only (iCloud sync and Game Center), while encrypted local Wi‑Fi sync, Nearby Play, and portable backups bridge across platforms.</p>
 
         <div class="study-oss-band" id="beta">
@@ -470,7 +470,7 @@
         <div class="study-oss-band" id="opensource">
           <div>
             <div class="study-oss-title">Free software under GPL-3.0.</div>
-            <p class="study-oss-body">Fianchetto is free software licensed under the GNU General Public License v3.0. Several foundational packages (<code>ChessCore</code>, <code>BoardKit</code>, <code>SwiftStockfish</code>, <code>SwiftReckless</code>, and <code>CSQLite</code>) are already public; the app repositories will open when the app ships.</p>
+            <p class="study-oss-body">Fianchetto is free software licensed under the GNU General Public License v3.0. Several foundational packages (<code>ChessCore</code>, <code>BoardKit</code>, <code>SwiftStockfish</code>, <code>SwiftReckless</code>, and <code>CSQLite</code>) are already public; the unified app repository will open when the app ships.</p>
           </div>
           <div style="display:flex;flex-direction:column;align-items:flex-end;gap:10px;">
             <span class="study-gpl-chip">GNU GPL v3.0</span>
@@ -572,7 +572,7 @@
       Fianchetto includes <a href="https://stockfishchess.org" rel="external">Stockfish</a>, the UCI chess engine by the Stockfish developers, derived from Glaurung 2.1 (GPL-3.0);
       <a href="https://github.com/CSSLab/maia3" rel="external">Maia&nbsp;3</a>, the human-like neural network chess engine by CSSLab, University of Toronto (AGPL-3.0, used with permission of the authors);
       and Reckless, the UCI chess engine by Arseniy Surkov (AGPL-3.0).
-      Cburnett piece graphics by Colin M.&nbsp;L. Burnett and Merida piece graphics by Armando Hernandez Marroquin (both GPL-2.0+), plus the opening book (CC0), come via <a href="https://lichess.org" rel="external">Lichess</a>, whose free APIs also power opening explorer, tablebase, and game import features. Inkwell, Crownline, Scandi, and Minimal are original piece sets commissioned for Fianchetto — © 2026 Jared Brewer, licensed <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="external license">CC BY-NC 4.0</a>; the board diagram on this page uses Inkwell.
+      Cburnett piece graphics by Colin M.&nbsp;L. Burnett (CC BY-SA 3.0), Merida piece graphics (GPL-2.0+), and the opening book (CC0) come via <a href="https://lichess.org" rel="external">Lichess</a>, whose free APIs also power opening explorer, tablebase, and game import features. Inkwell, Crownline, Scandi, and Minimal are original piece sets commissioned for Fianchetto — © 2026 Jared Brewer, licensed <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="external license">CC BY-NC 4.0</a>; the board diagram on this page uses Inkwell.
     </p>
     <p>
       Support for the Square&nbsp;Off Pro, Chessnut, ChessUp&nbsp;2, and Millennium eONE boards was developed by observing each board's publicly broadcast Bluetooth services with standard BLE tooling; no source code or assets from any of these manufacturers were used or derived. Square&nbsp;Off and Square&nbsp;Off Pro are trademarks of InfiVention Technologies Pvt.&nbsp;Ltd.; Chessnut and its board-model names are trademarks of Chessnut Technology Limited (Hong Kong); ChessUp and ChessUp&nbsp;2 are trademarks of Bryght&nbsp;Labs,&nbsp;Inc. (a Delaware corporation); Millennium and Millennium eONE are trademarks of MILLENNIUM&nbsp;2000&nbsp;GmbH. Fianchetto is not affiliated with, endorsed by, or sponsored by any of these manufacturers.

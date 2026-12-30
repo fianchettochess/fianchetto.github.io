@@ -39,7 +39,7 @@
 <main class="page">
 
   <h1>Privacy Policy</h1>
-  <p class="meta">Effective date: December 22, 2026 · Applies to Fianchetto on macOS, iOS, iPadOS, Android, Windows, and Linux, and to this website.</p>
+  <p class="meta">Effective date: December 30, 2026 · Applies to Fianchetto on macOS, iOS, iPadOS, Android, Windows, and Linux, and to this website.</p>
 
   <div class="summary-card">
     <h2>The short version</h2>
@@ -102,14 +102,15 @@
   <ul>
     <li><strong>Where it goes:</strong> it is sent only to <code>lichess.org</code> and <code>explorer.lichess.org</code>, over HTTPS, as an authorization header. It is never sent to Chess.com, the tablebase service, or anywhere else, and the share extension cannot access it.</li>
     <li><strong>Where it's stored (Apple platforms):</strong> in the system Keychain, accessible only when your device is unlocked, and synced across your devices via iCloud Keychain. It is deliberately excluded from library backup files.</li>
-    <li><strong>Where it's stored (Android):</strong> in the app's private preferences. This storage is private to the app but is not hardware-encrypted the way the Apple Keychain is, and — like the rest of the app's data — it may be included in your device's Android OS backup to your Google account (an operating-system feature, not something the app does). If that concerns you, you can skip saving a token on Android or disable Android device backup.</li>
+    <li><strong>Where it's stored (Android):</strong> in the app's private preferences. This storage is private to the app but is not hardware-encrypted the way the Apple Keychain is, and — like the rest of the app's data — it may be included in your device's Android OS backup to your Google account (an operating-system feature, not something the app does). If that concerns you, you can leave the token unset on Android or disable Android device backup.</li>
+    <li><strong>Where it's stored (Windows &amp; Linux):</strong> in the platform's local credential or app-private user configuration storage on your device, excluded from library backup files.</li>
   </ul>
   <p>You can remove the token at any time in Settings.</p>
 
   <h2>Device permissions</h2>
 
   <h3>Bluetooth</h3>
-  <p>Used only to connect a supported electronic chessboard — Square&nbsp;Off Pro, Chessnut, ChessUp&nbsp;2, or Millennium eONE. Moves travel directly between your device and the board over Bluetooth; nothing about your board play is sent over the internet. On Android 12 and later, the app uses the modern Bluetooth-scan permission with the "never for location" flag. On Android 6 through 11, the platform's own Bluetooth-scan API will not return nearby devices unless a location permission is held; the app requests it solely as that scan gate — declared with <code>maxSdkVersion="30"</code> so newer devices never see it — and never uses it to determine your location.</p>
+  <p>Used only to connect a supported electronic chessboard — Square&nbsp;Off Pro, Chessnut, ChessUp&nbsp;2, or Millennium eONE — or to play a Nearby Play game with another player in the same room. Moves travel directly between your devices over Bluetooth; nothing about your board play is sent over the internet. On Android 12 and later, the app uses the modern Bluetooth-scan permission with the "never for location" flag. On Android 6 through 11, the platform's own Bluetooth-scan API will not return nearby devices unless a location permission is held; the app requests it solely as that scan gate — declared with <code>maxSdkVersion="30"</code> so newer devices never see it — and never uses it to determine your location.</p>
 
   <h3>Microphone &amp; speech recognition</h3>
   <p>Used only for voice move entry, and only while you are using it.</p>
@@ -175,7 +176,7 @@
       Fianchetto includes <a href="https://stockfishchess.org" rel="external">Stockfish</a>, the UCI chess engine by the Stockfish developers, derived from Glaurung 2.1 (GPL-3.0);
       <a href="https://github.com/CSSLab/maia3" rel="external">Maia&nbsp;3</a>, the human-like neural network chess engine by CSSLab, University of Toronto (AGPL-3.0, used with permission of the authors);
       and Reckless, the UCI chess engine by Arseniy Surkov (AGPL-3.0).
-      Cburnett piece graphics by Colin M.&nbsp;L. Burnett and Merida piece graphics by Armando Hernandez Marroquin (both GPL-2.0+), plus the opening book (CC0), come via <a href="https://lichess.org" rel="external">Lichess</a>, whose free APIs also power opening explorer, tablebase, and game import features. Inkwell, Crownline, Scandi, and Minimal are original piece sets commissioned for Fianchetto — © 2026 Jared Brewer, licensed <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="external license">CC BY-NC 4.0</a>.
+      Cburnett piece graphics by Colin M.&nbsp;L. Burnett (CC BY-SA 3.0), Merida piece graphics (GPL-2.0+), and the opening book (CC0) come via <a href="https://lichess.org" rel="external">Lichess</a>, whose free APIs also power opening explorer, tablebase, and game import features. Inkwell, Crownline, Scandi, and Minimal are original piece sets commissioned for Fianchetto — © 2026 Jared Brewer, licensed <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="external license">CC BY-NC 4.0</a>.
     </p>
     <p>
       Square&nbsp;Off board support was developed by observing the board's publicly broadcast Bluetooth services with standard BLE tooling; no source code or assets from Square&nbsp;Off or InfiVention Technologies were used or derived. Square&nbsp;Off and Square&nbsp;Off Pro are trademarks of InfiVention Technologies Pvt.&nbsp;Ltd.; Fianchetto is not affiliated with, endorsed by, or sponsored by InfiVention Technologies.
