@@ -767,7 +767,7 @@ nav.site-nav {
 .study-privacy-inner {
   max-width: 1160px;
   margin: 0 auto;
-  padding: 0 2rem;
+  padding: 5rem 2rem;
   display: grid;
   grid-template-columns: 180px 1fr 320px;
   gap: 3.5rem;
@@ -1003,7 +1003,7 @@ nav.site-nav {
 .study-colophon-inner {
   max-width: 1160px;
   margin: 0 auto;
-  padding: 0 2rem;
+  padding: 5rem 2rem;
   display: grid;
   grid-template-columns: 1fr 340px;
   gap: 4rem;
@@ -1153,7 +1153,7 @@ footer {
 
   .study-import-entries { grid-template-columns: 1fr; gap: 0; }
 
-  .study-privacy-inner { grid-template-columns: 1fr; gap: 2.5rem; }
+  .study-privacy-inner { grid-template-columns: 1fr; gap: 2.5rem; padding: 3.5rem 1.5rem; }
 
   .study-stats-grid { grid-template-columns: 1fr 1fr; }
   .study-stat-entry:nth-child(3n) { border-right: 1px solid var(--study-rule); }
@@ -1163,7 +1163,7 @@ footer {
 
   .study-oss-band { grid-template-columns: 1fr; gap: 1rem; }
 
-  .study-colophon-inner { grid-template-columns: 1fr; gap: 2.5rem; }
+  .study-colophon-inner { grid-template-columns: 1fr; gap: 2.5rem; padding: 3.5rem 1.5rem; }
 
   .study-toc { top: 64px; }
 }
