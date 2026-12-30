@@ -4,17 +4,22 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Fianchetto is an open-source, offline-first chess study workbench for macOS, iPadOS, iOS, Android, Windows, and Linux. Analyze with Stockfish, Maia, and Reckless, build repertoires, and drill your own mistakes — all on-device." />
+  <link rel="canonical" href="https://fianchettochess.app/" />
   <meta name="theme-color" content="#0F2E1D" />
+  <meta property="og:site_name" content="Fianchetto" />
+  <meta property="og:url" content="https://fianchettochess.app/" />
   <meta property="og:title" content="Fianchetto — Offline-First Chess Study Workbench" />
   <meta property="og:description" content="Stockfish, Maia, and Reckless running locally on your own device. Review games, build repertoires, and drill your own mistakes — with no account." />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="https://fianchettochess.app/assets/og-card.png" />
+  <meta property="og:image:alt" content="Fianchetto chess study workbench preview" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Fianchetto — Offline-First Chess Study Workbench" />
   <meta name="twitter:description" content="Stockfish, Maia, and Reckless running locally on your own device. Review games, build repertoires, and drill your own mistakes — with no account." />
   <meta name="twitter:image" content="https://fianchettochess.app/assets/og-card.png" />
+  <meta name="twitter:image:alt" content="Fianchetto chess study workbench preview" />
   <link rel="icon" type="image/svg+xml" href="assets/icon.svg?v=2" />
   <link rel="icon" type="image/png" sizes="32x32" href="assets/icon-32.png?v=2" />
   <link rel="icon" type="image/png" sizes="64x64" href="assets/icon-64.png?v=2" />
@@ -22,7 +27,31 @@
   <link rel="stylesheet" href="styles.css" />
   <link rel="stylesheet" href="assets/fonts/fonts.css" />
   <link rel="stylesheet" href="study.css?v=3" />
-  <title>Fianchetto — Offline-First Chess Study</title>
+  <title>Fianchetto — Offline Chess Study App (Stockfish, Maia 3, Reckless)</title>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Fianchetto",
+    "url": "https://fianchettochess.app/",
+    "image": "https://fianchettochess.app/assets/og-card.png",
+    "applicationCategory": "GameApplication",
+    "operatingSystem": "macOS, iPadOS, iOS, Android, Windows, Linux",
+    "softwareVersion": "0.36",
+    "description": "An open-source, offline-first chess study workbench running Stockfish 19, Maia 3, and Reckless locally on your device. Review games, build opening repertoires, drill tactics and endgames mined from your own games, and connect Bluetooth chessboards — with no account or subscription.",
+    "license": "https://www.gnu.org/licenses/gpl-3.0.html",
+    "isAccessibleForFree": true,
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "author": {
+      "@type": "Person",
+      "name": "Jared Brewer"
+    }
+  }
+  </script>
 </head>
 <body>
 
@@ -87,9 +116,9 @@
            src="assets/wordmark.svg?v=2"
            alt="Fianchetto"
            width="2202" height="702" />
-      <p class="study-cover-headline">
+      <h1 class="study-cover-headline">
         A quiet place to<br><em>study your chess.</em>
-      </p>
+      </h1>
       <p class="study-cover-byline">Stockfish, Maia, and Reckless — all running on your own device.</p>
       <p class="study-cover-intro">
         Fianchetto is an offline-first chess workbench for macOS, iPadOS, and iOS,
