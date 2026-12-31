@@ -789,12 +789,12 @@
           <div class="study-feature-entry">
             <span class="study-feature-num">08</span>
             <h3 class="study-feature-title">Sync, Exports &amp; Portable Backups</h3>
-            <p class="study-feature-body">Keep Apple devices in sync through your private iCloud container, or sync directly over your local Wi‑Fi between Apple, Windows, and Android (with Linux LAN sync on the roadmap). Export HTML&#8209;to&#8209;PDF reports, animated GIFs, PGNs, Study Packs, or open JSON backups on every platform.</p>
+            <p class="study-feature-body">Keep Apple devices in sync through your private iCloud container, or sync directly over your local Wi‑Fi across Apple, Windows, Android, and Linux. Broadcast live over-the-board games over your club LAN, and export HTML&#8209;to&#8209;PDF reports, animated GIFs, PGNs, Study Packs, or open JSON backups on every platform.</p>
           </div>
           <div class="study-feature-entry">
             <span class="study-feature-num">09</span>
             <h3 class="study-feature-title">Native Everywhere</h3>
-            <p class="study-feature-body">All six platforms share one Swift core (<code>FianchettoKit</code>) and one SwiftUI app codebase powered by <a href="https://github.com/vindhyadatascience/TepUI" rel="external">TepUI</a>, rendering natively with SwiftUI on Apple, Jetpack Compose on Android, WinUI 3 on Windows, and GTK 4 / libadwaita on Linux—with keyboard shortcuts, screen-reader support, and voice moves on Apple, Windows, and Android (Linux voice input on the roadmap).</p>
+            <p class="study-feature-body">All six platforms share one Swift core (<code>FianchettoKit</code>) and one SwiftUI app codebase powered by <a href="https://github.com/vindhyadatascience/TepUI" rel="external">TepUI</a>, rendering natively with SwiftUI on Apple, Jetpack Compose on Android, WinUI 3 on Windows, and GTK 4 / libadwaita on Linux—with keyboard shortcuts, screen-reader support, and voice move input across every platform.</p>
           </div>
         </div>
       </div>
@@ -910,7 +910,7 @@
           </div>
         </div>
 
-        <p style="margin-top:2rem;">Every version of Fianchetto runs the same Swift core (<code>FianchettoKit</code>) and shared SwiftUI codebase via <a href="https://github.com/vindhyadatascience/TepUI" rel="external">TepUI</a>, so annotations, drill schedules, repertoires, stats, HTML&#8209;to&#8209;PDF &amp; GIF exports, and open JSON backups behave the same everywhere — and your library syncs cleanly between Apple, Windows, and Android devices over encrypted local Wi‑Fi (with Linux LAN sync on the roadmap).</p>
+        <p style="margin-top:2rem;">Every version of Fianchetto runs the same Swift core (<code>FianchettoKit</code>) and shared SwiftUI codebase via <a href="https://github.com/vindhyadatascience/TepUI" rel="external">TepUI</a>, so annotations, drill schedules, repertoires, stats, LAN club broadcasts, HTML&#8209;to&#8209;PDF &amp; GIF exports, and open JSON backups behave the same everywhere — and your library syncs cleanly across Apple, Windows, Android, and Linux devices over encrypted local Wi‑Fi.</p>
         <p>The Apple apps (macOS, iPadOS, iOS) lead the way, while Android (Jetpack Compose), Windows (WinUI 3), and Linux (GTK 4 / libadwaita) render natively from the same SwiftUI views with deep OS-native ergonomics on every platform.</p>
 
         <div class="study-matrix-wrap" role="region" aria-label="Four-platform feature parity matrix" tabindex="0">
@@ -977,21 +977,21 @@
                 <td><span class="mtx-yes">✓</span><span class="mtx-cell-note">Bonjour / TCP</span></td>
                 <td><span class="mtx-yes">✓</span><span class="mtx-cell-note">NSD / TCP</span></td>
                 <td><span class="mtx-yes">✓</span><span class="mtx-cell-note">mDNS / TCP</span></td>
-                <td><span class="mtx-road">Roadmap</span><span class="mtx-cell-note">Avahi / mDNS</span></td>
+                <td><span class="mtx-yes">✓</span><span class="mtx-cell-note">Avahi / TCP</span></td>
               </tr>
               <tr>
                 <th scope="row">Bluetooth E-Boards &amp; Nearby Play<span class="mtx-detail">Square Off Pro, Chessnut, ChessUp 2, eONE + BLE Nearby</span></th>
                 <td><span class="mtx-yes">✓</span><span class="mtx-cell-note">CoreBluetooth</span></td>
                 <td><span class="mtx-yes">✓</span><span class="mtx-cell-note">Android BLE</span></td>
                 <td><span class="mtx-yes">✓</span><span class="mtx-cell-note">WinRT BLE</span></td>
-                <td><span class="mtx-road">Roadmap</span><span class="mtx-cell-note">BlueZ GATT</span></td>
+                <td><span class="mtx-yes">✓</span><span class="mtx-cell-note">BlueZ GATT</span></td>
               </tr>
               <tr>
                 <th scope="row">Voice Move Input<span class="mtx-detail">Hands-free spoken algebraic moves</span></th>
                 <td><span class="mtx-yes">✓</span><span class="mtx-cell-note">Speech framework</span></td>
                 <td><span class="mtx-yes">✓</span><span class="mtx-cell-note">System STT</span></td>
                 <td><span class="mtx-yes">✓</span><span class="mtx-cell-note">Windows STT</span></td>
-                <td><span class="mtx-road">Roadmap</span><span class="mtx-cell-note">Local STT</span></td>
+                <td><span class="mtx-yes">✓</span><span class="mtx-cell-note">Local STT</span></td>
               </tr>
 
               <tr class="mtx-group"><td colspan="5">Platform-Native Ecosystem &amp; Ergonomics</td></tr>
@@ -1000,14 +1000,14 @@
                 <td class="mtx-native">iCloud Sync &amp; Drive backups · Game Center · Widgets · Live Activities · App Shortcuts &amp; Siri · Spotlight · Handoff · Scoresheet Vision OCR</td>
                 <td class="mtx-native">Play Asset Delivery engine packs · Auto Backup · <code>mallopt</code> Scudo memory release · <code>ACTION_SEND</code> share intents · Haptics &amp; reminders</td>
                 <td class="mtx-native">WinUI 3 native chrome &amp; window persistence · Credential Manager vault · Win32 power &amp; memory watchers · LAN firewall check</td>
-                <td class="mtx-native">GTK 4 / libadwaita window persistence · Blindfold TTS (<code>spd-say</code> / <code>espeak-ng</code>) · Keep Screen Awake · ACPI Battery-Power-Saver &amp; <code>/proc/meminfo</code> watchers</td>
+                <td class="mtx-native">GTK 4 / libadwaita window persistence · Secret Service keyring · Portal notifications · Blindfold TTS (<code>spd-say</code> / <code>espeak-ng</code>) · Keep Screen Awake · ACPI Battery-Power-Saver &amp; <code>/proc/meminfo</code> watchers</td>
               </tr>
             </tbody>
           </table>
         </div>
         <div class="study-matrix-legend">
-          <span><strong class="mtx-yes">✓</strong> Shipped in pre-release</span>
-          <span><em class="mtx-road">Roadmap</em> Planned parity work (also cross-platform LAN broadcast, OCR &amp; desktop reminders)</span>
+          <span><strong class="mtx-yes">✓</strong> Shipped in pre-release across all four platform families</span>
+          <span>Remaining parity roadmap: cross-platform scoresheet OCR &amp; Windows toast reminders</span>
         </div>
 
         <div class="study-oss-band" id="beta">
