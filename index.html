@@ -26,7 +26,7 @@
   <link rel="apple-touch-icon" href="assets/icon-512.png?v=2" />
   <link rel="stylesheet" href="styles.css" />
   <link rel="stylesheet" href="assets/fonts/fonts.css" />
-  <link rel="stylesheet" href="study.css?v=4" />
+  <link rel="stylesheet" href="study.css?v=5" />
   <title>Fianchetto — Offline Chess Study App (Stockfish, Maia 3, Reckless)</title>
   <script type="application/ld+json">
   {
@@ -323,20 +323,20 @@
       </div>
       <div>
         <h2 class="study-section-title">One shared core, native on every screen.</h2>
-        <p class="study-gallery-intro">Fianchetto adapts its layout to each platform — full split-view workbenches on macOS, iPadOS, and foldables, Liquid Glass panels on iOS, and Material 3 Jetpack Compose on Android via <a href="https://github.com/vindhyadatascience/TepUI" rel="external">TepUI</a>.</p>
+        <p class="study-gallery-intro">Fianchetto adapts its layout to each platform — full split-view workbenches on macOS, Linux (GTK 4 / libadwaita), iPadOS, Android tablets, and foldables, Liquid Glass panels on iOS, and Material 3 Jetpack Compose on Android via <a href="https://github.com/vindhyadatascience/TepUI" rel="external">TepUI</a>.</p>
 
         <!-- Featured desktop plate: macOS -->
         <figure class="study-gallery-plate study-gallery-plate-featured">
           <div class="study-gallery-stage">
             <img class="study-gallery-img study-gallery-img-mac"
                  src="assets/screenshots/macos-analysis.webp"
-                 alt="Fianchetto on macOS in dark mode showing live three-engine analysis of Anderssen vs Dufresne with Stockfish, Maia, and Reckless arrows overlaid on the board"
-                 width="1600" height="1000" loading="lazy" decoding="async" />
+                 alt="Fianchetto on macOS 27.3 in Liquid Glass dark mode showing live three-engine analysis of Anderssen vs Dufresne with Stockfish, Maia, and Reckless arrows and three evaluation bars"
+                 width="1600" height="988" loading="lazy" decoding="async" />
           </div>
           <figcaption class="study-gallery-caption">
-            <span class="study-gallery-platform">macOS · Native SwiftUI · Dark Mode</span>
+            <span class="study-gallery-platform">macOS 27.3 · Native SwiftUI · Liquid Glass Dark Mode</span>
             <span class="study-gallery-title">Three-engine live analysis on desktop</span>
-            <span class="study-gallery-desc">Sidebar navigation, dual evaluation bars, annotated move list, and Stockfish, Maia 3, and Reckless running side by side locally.</span>
+            <span class="study-gallery-desc">Sidebar navigation, three evaluation bars (Maia, Stockfish, Reckless), annotated move list, and all three engines running side by side locally.</span>
           </figcaption>
         </figure>
 
@@ -371,7 +371,53 @@
           </figure>
         </div>
 
-        <!-- Mobile phone quartet: iOS 27.3 + Android Galaxy A17 -->
+        <!-- Linux desktop pair: GTK 4 / libadwaita -->
+        <div class="study-gallery-pair-even">
+          <figure class="study-gallery-plate">
+            <div class="study-gallery-stage">
+              <img class="study-gallery-img study-gallery-img-desktop"
+                   src="assets/screenshots/linux-analysis.webp"
+                   alt="Fianchetto on Linux running native GTK 4 and libadwaita showing live three-engine analysis with Stockfish 19, Maia 3 ONNX, Reckless, three evaluation bars, and interactive evaluation graph"
+                   width="1430" height="890" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="study-gallery-caption">
+              <span class="study-gallery-platform">Linux · GTK 4 / libadwaita · TepUI</span>
+              <span class="study-gallery-title">Three-engine live analysis on Linux</span>
+              <span class="study-gallery-desc">Stockfish 19, Maia 3 (ONNX Runtime), and Reckless running locally alongside three eval bars and the evaluation graph.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="study-gallery-plate">
+            <div class="study-gallery-stage">
+              <img class="study-gallery-img study-gallery-img-desktop"
+                   src="assets/screenshots/linux-stats.webp"
+                   alt="Fianchetto Statistics view on Linux GTK 4 showing overall win rate, color split, 86.8% accuracy, phase breakdown, and 5-move window accuracy chart"
+                   width="1430" height="890" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="study-gallery-caption">
+              <span class="study-gallery-platform">Linux · GTK 4 / libadwaita · TepUI</span>
+              <span class="study-gallery-title">Library-wide Statistics &amp; accuracy trends</span>
+              <span class="study-gallery-desc">Color, phase, and 5-move window accuracy breakdowns, Period Recaps, and Insight Queries in native GTK 4.</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- Android tablet wide plate: Material 3 Jetpack Compose -->
+        <figure class="study-gallery-plate study-gallery-plate-featured study-gallery-wide">
+          <div class="study-gallery-stage">
+            <img class="study-gallery-img study-gallery-img-tablet"
+                 src="assets/screenshots/android-tablet-review.webp"
+                 alt="Fianchetto on an Android tablet running native Material 3 Jetpack Compose showing sidebar navigation, chessboard, and Game Review with 86.8% vs 84.8% accuracy cards, Verify with Reckless, and evaluation graph"
+                 width="1600" height="900" loading="lazy" decoding="async" />
+          </div>
+          <figcaption class="study-gallery-caption">
+            <span class="study-gallery-platform">Android Tablet · Material 3 Jetpack Compose · TepUI</span>
+            <span class="study-gallery-title">Dual-pane Game Review on Android tablets</span>
+            <span class="study-gallery-desc">Full sidebar navigation, interactive board, per-side accuracy cards, Reckless consensus verification, and evaluation graph rendered natively in Material 3.</span>
+          </figcaption>
+        </figure>
+
+        <!-- Mobile phone quartet: iOS 27.3 + Android -->
         <div class="study-gallery-phones">
           <figure class="study-gallery-plate">
             <div class="study-gallery-stage">
@@ -405,11 +451,11 @@
             <div class="study-gallery-stage">
               <img class="study-gallery-img study-gallery-img-phone"
                    src="assets/screenshots/android-repertoire.webp"
-                   alt="Fianchetto on Samsung Galaxy A17 running native Android Jetpack Compose showing White and Black repertoires, Readiness, Practice, Unfinished Lines, Weak Prepared Moves, and Deviations"
+                   alt="Fianchetto on Android running native Material 3 Jetpack Compose showing White and Black repertoires, Readiness, Practice, Unfinished Lines, Weak Prepared Moves, and Deviations"
                    width="660" height="1430" loading="lazy" decoding="async" />
             </div>
             <figcaption class="study-gallery-caption">
-              <span class="study-gallery-platform">Android · Galaxy A17</span>
+              <span class="study-gallery-platform">Android · Phone · Material 3</span>
               <span class="study-gallery-title">Repertoire &amp; Readiness</span>
               <span class="study-gallery-desc">Native Jetpack Compose UI with chapters, audits, and deviation checks.</span>
             </figcaption>
@@ -419,18 +465,18 @@
             <div class="study-gallery-stage">
               <img class="study-gallery-img study-gallery-img-phone"
                    src="assets/screenshots/android-play.webp"
-                   alt="Fianchetto Play vs Engine setup screen on Samsung Galaxy A17 showing Maia, Stockfish, and Reckless opponent cards with Standard and Chess960 variant toggle"
-                   width="660" height="1430" loading="lazy" decoding="async" />
+                   alt="Fianchetto Play vs Engine setup screen on Android Material 3 Jetpack Compose showing Maia, Stockfish, and Reckless opponent cards, Standard and Chess960 toggle, and 1500 Elo slider"
+                   width="900" height="1599" loading="lazy" decoding="async" />
             </div>
             <figcaption class="study-gallery-caption">
-              <span class="study-gallery-platform">Android · Galaxy A17</span>
+              <span class="study-gallery-platform">Android · Phone · Material 3</span>
               <span class="study-gallery-title">Play vs three engines</span>
               <span class="study-gallery-desc">Spar against Maia, Stockfish, or Reckless in Standard or Chess960.</span>
             </figcaption>
           </figure>
         </div>
 
-        <p class="study-gallery-note">All screenshots above are unretouched captures from macOS, iPadOS, iOS 27.3, and real Samsung Galaxy A17 hardware. Native Windows (WinUI 3) and Linux (GTK 4 / libadwaita) captures will join this gallery as those desktop builds complete visual QA.</p>
+        <p class="study-gallery-note">All screenshots above are unretouched captures from macOS 27.3, iPadOS 27.3, iOS 27.3, Android (tablet and phone running Material 3 Jetpack Compose), and Linux (GTK 4 / libadwaita). Native Windows (WinUI 3) captures will join this gallery once the desktop build completes visual QA.</p>
       </div>
     </div>
   </section>

@@ -1438,6 +1438,24 @@ section#specs {
   max-width: 100%;
 }
 
+.study-gallery-pair-even {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+  margin-top: 1.25rem;
+  align-items: stretch;
+}
+
+.study-gallery-wide {
+  margin-top: 1.25rem;
+}
+
+.study-gallery-img-desktop {
+  border-radius: 10px;
+  border: 1px solid rgba(26, 21, 14, 0.13);
+  box-shadow: 0 12px 28px rgba(26, 21, 14, 0.12);
+}
+
 .study-gallery-phones {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -1634,7 +1652,8 @@ section#specs {
 }
 
 @media (max-width: 900px) {
-  .study-gallery-pair {
+  .study-gallery-pair,
+  .study-gallery-pair-even {
     grid-template-columns: 1fr;
   }
   .study-gallery-pair .study-gallery-img-tablet {
