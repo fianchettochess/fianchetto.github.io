@@ -26,7 +26,7 @@
   <link rel="apple-touch-icon" href="assets/icon-512.png?v=2" />
   <link rel="stylesheet" href="styles.css" />
   <link rel="stylesheet" href="assets/fonts/fonts.css" />
-  <link rel="stylesheet" href="study.css?v=3" />
+  <link rel="stylesheet" href="study.css?v=4" />
   <title>Fianchetto — Offline Chess Study App (Stockfish, Maia 3, Reckless)</title>
   <script type="application/ld+json">
   {
@@ -63,6 +63,7 @@
   </a>
   <div class="nav-links">
     <a href="#engines">Engines</a>
+    <a href="#screenshots">Screenshots</a>
     <a href="#features">Features</a>
     <a href="#import">Import</a>
     <a href="#privacy">Privacy</a>
@@ -75,6 +76,7 @@
     <summary aria-label="Open navigation menu"><span></span><span></span><span></span></summary>
     <div class="nav-menu-panel">
       <a href="#engines">Engines</a>
+      <a href="#screenshots">Screenshots</a>
       <a href="#features">Features</a>
       <a href="#import">Import</a>
       <a href="#privacy">Privacy</a>
@@ -90,12 +92,13 @@
 <nav class="study-toc" aria-label="Sections">
   <div class="study-toc-inner">
     <a class="study-toc-item" href="#engines"><span class="study-toc-num">§I</span>Engines</a>
-    <a class="study-toc-item" href="#features"><span class="study-toc-num">§II</span>Features</a>
-    <a class="study-toc-item" href="#import"><span class="study-toc-num">§III</span>Import</a>
-    <a class="study-toc-item" href="#privacy"><span class="study-toc-num">§IV</span>Privacy</a>
-    <a class="study-toc-item" href="#platforms"><span class="study-toc-num">§V</span>Platforms</a>
-    <a class="study-toc-item" href="#opensource"><span class="study-toc-num">§VI</span>Free Software</a>
-    <a class="study-toc-item" href="/docs/"><span class="study-toc-num">§VII</span>Docs</a>
+    <a class="study-toc-item" href="#screenshots"><span class="study-toc-num">§II</span>In Action</a>
+    <a class="study-toc-item" href="#features"><span class="study-toc-num">§III</span>Features</a>
+    <a class="study-toc-item" href="#import"><span class="study-toc-num">§IV</span>Import</a>
+    <a class="study-toc-item" href="#privacy"><span class="study-toc-num">§V</span>Privacy</a>
+    <a class="study-toc-item" href="#platforms"><span class="study-toc-num">§VI</span>Platforms</a>
+    <a class="study-toc-item" href="#specs"><span class="study-toc-num">§VII</span>At a Glance</a>
+    <a class="study-toc-item" href="/docs/"><span class="study-toc-num">§VIII</span>Docs</a>
   </div>
 </nav>
 
@@ -308,12 +311,137 @@
   </section>
 
   <!-- ═══════════════════════════════════════════════════════════════
-       §II — FEATURES
+       §II — IN ACTION (REAL SCREENSHOTS)
+  ════════════════════════════════════════════════════════════════ -->
+  <section class="study-section" id="screenshots">
+    <div class="study-layout">
+      <div class="study-sidebar">
+        <span class="study-section-num">§II</span>
+        <div class="study-sidebar-title">In Action</div>
+        <div class="study-sidebar-rule"></div>
+        <p class="study-sidebar-meta">Actual captures across desktop, tablet, foldable, and mobile devices.</p>
+      </div>
+      <div>
+        <h2 class="study-section-title">One shared core, native on every screen.</h2>
+        <p class="study-gallery-intro">Fianchetto adapts its layout to each platform — full split-view workbenches on macOS, iPadOS, and foldables, Liquid Glass panels on iOS, and Material 3 Jetpack Compose on Android via <a href="https://github.com/vindhyadatascience/TepUI" rel="external">TepUI</a>.</p>
+
+        <!-- Featured desktop plate: macOS -->
+        <figure class="study-gallery-plate study-gallery-plate-featured">
+          <div class="study-gallery-stage">
+            <img class="study-gallery-img study-gallery-img-mac"
+                 src="assets/screenshots/macos-analysis.webp"
+                 alt="Fianchetto on macOS in dark mode showing live three-engine analysis of Anderssen vs Dufresne with Stockfish, Maia, and Reckless arrows overlaid on the board"
+                 width="1600" height="1000" loading="lazy" decoding="async" />
+          </div>
+          <figcaption class="study-gallery-caption">
+            <span class="study-gallery-platform">macOS · Native SwiftUI · Dark Mode</span>
+            <span class="study-gallery-title">Three-engine live analysis on desktop</span>
+            <span class="study-gallery-desc">Sidebar navigation, dual evaluation bars, annotated move list, and Stockfish, Maia 3, and Reckless running side by side locally.</span>
+          </figcaption>
+        </figure>
+
+        <!-- Tablet & foldable pair -->
+        <div class="study-gallery-pair">
+          <figure class="study-gallery-plate">
+            <div class="study-gallery-stage">
+              <img class="study-gallery-img study-gallery-img-tablet"
+                   src="assets/screenshots/duo-review.webp"
+                   alt="Fianchetto unfolded on iPhone Duo showing dual-pane Game Review with board on the left and 86.5% vs 83.1% accuracy cards, Verify with Reckless, and evaluation graph on the right"
+                   width="1426" height="1003" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="study-gallery-caption">
+              <span class="study-gallery-platform">iOS 27.3 · Foldable (iPhone Duo)</span>
+              <span class="study-gallery-title">Dual-pane Game Review &amp; consensus check</span>
+              <span class="study-gallery-desc">Board on the left; per-side accuracy, Reckless verification, evaluation graph, and move quizzes on the right.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="study-gallery-plate">
+            <div class="study-gallery-stage">
+              <img class="study-gallery-img study-gallery-img-tablet"
+                   src="assets/screenshots/ipad-repertoire.webp"
+                   alt="Fianchetto on 13-inch iPad showing the full training sidebar, multi-board tabs, and Evans Gambit opening repertoire builder"
+                   width="1050" height="1400" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="study-gallery-caption">
+              <span class="study-gallery-platform">iPadOS 27.3 · iPad 13&Prime;</span>
+              <span class="study-gallery-title">Opening Repertoire Studio</span>
+              <span class="study-gallery-desc">Full split-view sidebar, multi-board tabs, live move recording, and unfinished-line gap alerts.</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- Mobile phone quartet: iOS 27.3 + Android Galaxy A17 -->
+        <div class="study-gallery-phones">
+          <figure class="study-gallery-plate">
+            <div class="study-gallery-stage">
+              <img class="study-gallery-img study-gallery-img-phone"
+                   src="assets/screenshots/iphone-analysis.webp"
+                   alt="Fianchetto on iPhone 6.9-inch showing three evaluation bars, multi-colored engine arrows, and the Liquid Glass engine drawer with Maia 1500 and Stockfish depth 18"
+                   width="660" height="1434" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="study-gallery-caption">
+              <span class="study-gallery-platform">iOS 27.3 · iPhone</span>
+              <span class="study-gallery-title">Live analysis sheet</span>
+              <span class="study-gallery-desc">Three eval bars (Maia, Stockfish, Reckless) with Liquid Glass controls.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="study-gallery-plate">
+            <div class="study-gallery-stage">
+              <img class="study-gallery-img study-gallery-img-phone"
+                   src="assets/screenshots/iphone-train.webp"
+                   alt="Fianchetto Training Hub on iPhone showing Today's Study Mix, Puzzles, Tactics, Close Calls, Combinations, Traps, Punish, Openings, Turning Points, and Middlegame"
+                   width="660" height="1434" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="study-gallery-caption">
+              <span class="study-gallery-platform">iOS 27.3 · iPhone</span>
+              <span class="study-gallery-title">Training Hub &amp; Study Mix</span>
+              <span class="study-gallery-desc">Due drills mined from your own games across every phase.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="study-gallery-plate">
+            <div class="study-gallery-stage">
+              <img class="study-gallery-img study-gallery-img-phone"
+                   src="assets/screenshots/android-repertoire.webp"
+                   alt="Fianchetto on Samsung Galaxy A17 running native Android Jetpack Compose showing White and Black repertoires, Readiness, Practice, Unfinished Lines, Weak Prepared Moves, and Deviations"
+                   width="660" height="1430" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="study-gallery-caption">
+              <span class="study-gallery-platform">Android · Galaxy A17</span>
+              <span class="study-gallery-title">Repertoire &amp; Readiness</span>
+              <span class="study-gallery-desc">Native Jetpack Compose UI with chapters, audits, and deviation checks.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="study-gallery-plate">
+            <div class="study-gallery-stage">
+              <img class="study-gallery-img study-gallery-img-phone"
+                   src="assets/screenshots/android-play.webp"
+                   alt="Fianchetto Play vs Engine setup screen on Samsung Galaxy A17 showing Maia, Stockfish, and Reckless opponent cards with Standard and Chess960 variant toggle"
+                   width="660" height="1430" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="study-gallery-caption">
+              <span class="study-gallery-platform">Android · Galaxy A17</span>
+              <span class="study-gallery-title">Play vs three engines</span>
+              <span class="study-gallery-desc">Spar against Maia, Stockfish, or Reckless in Standard or Chess960.</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <p class="study-gallery-note">All screenshots above are unretouched captures from macOS, iPadOS, iOS 27.3, and real Samsung Galaxy A17 hardware. Native Windows (WinUI 3) and Linux (GTK 4 / libadwaita) captures will join this gallery as those desktop builds complete visual QA.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════════
+       §III — FEATURES
   ════════════════════════════════════════════════════════════════ -->
   <section class="study-section" id="features">
     <div class="study-layout">
       <div class="study-sidebar">
-        <span class="study-section-num">§II</span>
+        <span class="study-section-num">§III</span>
         <div class="study-sidebar-title">Features</div>
         <div class="study-sidebar-rule"></div>
         <p class="study-sidebar-meta">From opening prep to endgame technique, built around your own games.</p>
@@ -360,8 +488,8 @@
           </div>
           <div class="study-feature-entry">
             <span class="study-feature-num">08</span>
-            <h3 class="study-feature-title">Sync &amp; Portable Backups</h3>
-            <p class="study-feature-body">Keep Apple devices in sync through your private iCloud container, or sync directly over your local Wi‑Fi between Apple, Windows, and Android (with Linux LAN sync on the roadmap). Export open JSON backups or share Study Packs anytime.</p>
+            <h3 class="study-feature-title">Sync, Exports &amp; Portable Backups</h3>
+            <p class="study-feature-body">Keep Apple devices in sync through your private iCloud container, or sync directly over your local Wi‑Fi between Apple, Windows, and Android (with Linux LAN sync on the roadmap). Export HTML&#8209;to&#8209;PDF reports, animated GIFs, PGNs, Study Packs, or open JSON backups on every platform.</p>
           </div>
           <div class="study-feature-entry">
             <span class="study-feature-num">09</span>
@@ -374,12 +502,12 @@
   </section>
 
   <!-- ═══════════════════════════════════════════════════════════════
-       §III — IMPORT
+       §IV — IMPORT
   ════════════════════════════════════════════════════════════════ -->
   <section class="study-section" id="import">
     <div class="study-layout">
       <div class="study-sidebar">
-        <span class="study-section-num">§III</span>
+        <span class="study-section-num">§IV</span>
         <div class="study-sidebar-title">Import</div>
         <div class="study-sidebar-rule"></div>
         <p class="study-sidebar-meta">Bring your existing games in seconds. Analysis and puzzle mining run quietly in the background.</p>
@@ -412,12 +540,12 @@
 </div><!-- /study-wrapper -->
 
 <!-- ═══════════════════════════════════════════════════════════════
-     §IV — PRIVACY (dark section, outside wrapper)
+     §V — PRIVACY (dark section, outside wrapper)
 ════════════════════════════════════════════════════════════════ -->
 <section class="study-privacy" id="privacy">
   <div class="study-privacy-inner">
     <div class="study-sidebar">
-      <span class="study-section-num">§IV</span>
+      <span class="study-section-num">§V</span>
       <div class="study-sidebar-title">Privacy</div>
     </div>
     <div class="study-privacy-body">
@@ -442,15 +570,15 @@
 <div class="study-wrapper">
 
   <!-- ═══════════════════════════════════════════════════════════════
-       §V — PLATFORMS
+       §VI — PLATFORMS
   ════════════════════════════════════════════════════════════════ -->
   <section class="study-section" id="platforms">
     <div class="study-layout">
       <div class="study-sidebar">
-        <span class="study-section-num">§V</span>
+        <span class="study-section-num">§VI</span>
         <div class="study-sidebar-title">Platforms</div>
         <div class="study-sidebar-rule"></div>
-        <p class="study-sidebar-meta">One shared Swift core, six native platforms.</p>
+        <p class="study-sidebar-meta">One shared Swift core, six native platforms across four OS families.</p>
       </div>
       <div class="study-platforms-body">
         <h2 class="study-section-title">macOS, iPadOS, and iOS —<br>alongside Windows, Android,<br>and Linux.</h2>
@@ -482,37 +610,104 @@
           </div>
         </div>
 
-        <p style="margin-top:2rem;">Every version of Fianchetto runs the same Swift core (<code>FianchettoKit</code>) and shared SwiftUI codebase via <a href="https://github.com/vindhyadatascience/TepUI" rel="external">TepUI</a>, so annotations, drill schedules, repertoires, stats, and backups behave the same everywhere — and your library syncs cleanly between Apple, Windows, and Android devices over local Wi‑Fi (with Linux LAN sync on the roadmap).</p>
-        <p>The Apple apps (macOS, iPadOS, iOS) lead the way, with Windows (WinUI 3), Android (Jetpack Compose), and Linux (GTK 4 / libadwaita) built from the same SwiftUI views. All three engines, training drills, repertoires, and open backups already run on all four platform families, while Bluetooth chessboards, Nearby Play, and voice moves are live on Apple, Windows, and Android.</p>
-        <p>A handful of ecosystem services remain platform-native (iCloud sync, Game Center, Widgets, Spotlight, and Handoff on Apple; Play Asset Delivery and Android Auto Backup on Android), while encrypted local Wi‑Fi sync, Nearby Play, and portable backups bridge across platforms.</p>
+        <p style="margin-top:2rem;">Every version of Fianchetto runs the same Swift core (<code>FianchettoKit</code>) and shared SwiftUI codebase via <a href="https://github.com/vindhyadatascience/TepUI" rel="external">TepUI</a>, so annotations, drill schedules, repertoires, stats, HTML&#8209;to&#8209;PDF &amp; GIF exports, and open JSON backups behave the same everywhere — and your library syncs cleanly between Apple, Windows, and Android devices over encrypted local Wi‑Fi (with Linux LAN sync on the roadmap).</p>
+        <p>The Apple apps (macOS, iPadOS, iOS) lead the way, while Android (Jetpack Compose), Windows (WinUI 3), and Linux (GTK 4 / libadwaita) render natively from the same SwiftUI views with deep OS-native ergonomics on every platform.</p>
 
-        <div class="study-engines-grid" style="margin-top:2rem;" aria-label="Platform parity overview">
-          <div class="study-engine-entry">
-            <span class="study-engine-badge badge-sf">All 4 Platforms</span>
-            <h3 class="study-engine-title">Shared Core</h3>
-            <ul class="study-engine-specs">
-              <li><strong>Engines:</strong> Stockfish 19, Maia 3 (Core ML / ONNX) &amp; Reckless</li>
-              <li><strong>Study:</strong> Analysis, consensus review, Chess960, repertoire &amp; all trainers</li>
-              <li><strong>Data:</strong> SQLite library, stats, Study Packs, HTML/PGN &amp; open JSON backups</li>
-            </ul>
-          </div>
-          <div class="study-engine-entry">
-            <span class="study-engine-badge badge-maia">OS-Native</span>
-            <h3 class="study-engine-title">Ecosystem Services</h3>
-            <ul class="study-engine-specs">
-              <li><strong>Apple:</strong> iCloud sync, Game Center, Widgets, Live Activities, Spotlight, Shortcuts &amp; Handoff</li>
-              <li><strong>Android:</strong> Play Asset Delivery, Auto Backup &amp; share intents</li>
-              <li><strong>Apple · Win · Android:</strong> Local Wi‑Fi Sync, BLE e-boards, Nearby Play &amp; voice moves</li>
-            </ul>
-          </div>
-          <div class="study-engine-entry">
-            <span class="study-engine-badge badge-reck">Roadmap</span>
-            <h3 class="study-engine-title">Closing the Gaps</h3>
-            <ul class="study-engine-specs">
-              <li><strong>Linux:</strong> Local Wi‑Fi Sync, BlueZ e-boards &amp; Nearby Play, voice moves &amp; <code>libsecret</code> vault</li>
-              <li><strong>Cross-platform:</strong> LAN club live broadcast, scoresheet OCR &amp; desktop review reminders</li>
-            </ul>
-          </div>
+        <div class="study-matrix-wrap" role="region" aria-label="Four-platform feature parity matrix" tabindex="0">
+          <table class="study-matrix">
+            <thead>
+              <tr>
+                <th scope="col">Capability</th>
+                <th scope="col">Apple<span class="mtx-sub">macOS · iPadOS · iOS</span></th>
+                <th scope="col">Android<span class="mtx-sub">Jetpack Compose</span></th>
+                <th scope="col">Windows<span class="mtx-sub">WinUI 3</span></th>
+                <th scope="col">Linux<span class="mtx-sub">GTK 4 / libadwaita</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="mtx-group"><td colspan="5">Engines &amp; Analysis</td></tr>
+              <tr>
+                <th scope="row">Stockfish 19 &amp; Reckless<span class="mtx-detail">NNUE local analysis, annotation &amp; play</span></th>
+                <td><span class="mtx-yes">✓</span><span class="mtx-cell-note">On-device</span></td>
+                <td><span class="mtx-yes">✓</span><span class="mtx-cell-note">On-device</span></td>
+                <td><span class="mtx-yes">✓</span><span class="mtx-cell-note">On-device</span></td>
+                <td><span class="mtx-yes">✓</span><span class="mtx-cell-note">On-device</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Maia 3 (600–2600 Elo)<span class="mtx-detail">Human move prediction &amp; sparring</span></th>
+                <td><span class="mtx-yes">✓</span><span class="mtx-cell-note">Core ML</span></td>
+                <td><span class="mtx-yes">✓</span><span class="mtx-cell-note">ONNX Runtime</span></td>
+                <td><span class="mtx-yes">✓</span><span class="mtx-cell-note">ONNX Runtime</span></td>
+                <td><span class="mtx-yes">✓</span><span class="mtx-cell-note">ONNX Runtime</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Board, Chess960 &amp; Themes<span class="mtx-detail">7 active piece sets · 6 board themes · multi-tab</span></th>
+                <td><span class="mtx-yes">✓</span><span class="mtx-cell-note">Full</span></td>
+                <td><span class="mtx-yes">✓</span><span class="mtx-cell-note">Full</span></td>
+                <td><span class="mtx-yes">✓</span><span class="mtx-cell-note">Full</span></td>
+                <td><span class="mtx-yes">✓</span><span class="mtx-cell-note">Full</span></td>
+              </tr>
+
+              <tr class="mtx-group"><td colspan="5">Study, Training &amp; Library</td></tr>
+              <tr>
+                <th scope="row">Consensus Review &amp; Stats<span class="mtx-detail">Accuracy, eval graph, Guess Elo, Study Mix</span></th>
+                <td><span class="mtx-yes">✓</span><span class="mtx-cell-note">Full</span></td>
+                <td><span class="mtx-yes">✓</span><span class="mtx-cell-note">Full</span></td>
+                <td><span class="mtx-yes">✓</span><span class="mtx-cell-note">Full</span></td>
+                <td><span class="mtx-yes">✓</span><span class="mtx-cell-note">Full</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Repertoire &amp; All Trainers<span class="mtx-detail">Tactics, Endgames ≤7p, Traps, Scouting, SRS/FSRS</span></th>
+                <td><span class="mtx-yes">✓</span><span class="mtx-cell-note">Full</span></td>
+                <td><span class="mtx-yes">✓</span><span class="mtx-cell-note">Full</span></td>
+                <td><span class="mtx-yes">✓</span><span class="mtx-cell-note">Full</span></td>
+                <td><span class="mtx-yes">✓</span><span class="mtx-cell-note">Full</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Exports &amp; Open Backups<span class="mtx-detail">HTML→PDF · Animated GIF · PGN · Study Packs · JSON</span></th>
+                <td><span class="mtx-yes">✓</span><span class="mtx-cell-note">HTML→PDF, GIF &amp; JSON</span></td>
+                <td><span class="mtx-yes">✓</span><span class="mtx-cell-note">HTML→PDF, GIF &amp; JSON</span></td>
+                <td><span class="mtx-yes">✓</span><span class="mtx-cell-note">HTML→PDF, GIF &amp; JSON</span></td>
+                <td><span class="mtx-yes">✓</span><span class="mtx-cell-note">HTML→PDF, GIF &amp; JSON</span></td>
+              </tr>
+
+              <tr class="mtx-group"><td colspan="5">Sync, Hardware &amp; Input</td></tr>
+              <tr>
+                <th scope="row">Encrypted Local Wi‑Fi Sync<span class="mtx-detail">Direct peer-to-peer Noise LAN sync</span></th>
+                <td><span class="mtx-yes">✓</span><span class="mtx-cell-note">Bonjour / TCP</span></td>
+                <td><span class="mtx-yes">✓</span><span class="mtx-cell-note">NSD / TCP</span></td>
+                <td><span class="mtx-yes">✓</span><span class="mtx-cell-note">mDNS / TCP</span></td>
+                <td><span class="mtx-road">Roadmap</span><span class="mtx-cell-note">Avahi / mDNS</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Bluetooth E-Boards &amp; Nearby Play<span class="mtx-detail">Square Off Pro, Chessnut, ChessUp 2, eONE + BLE Nearby</span></th>
+                <td><span class="mtx-yes">✓</span><span class="mtx-cell-note">CoreBluetooth</span></td>
+                <td><span class="mtx-yes">✓</span><span class="mtx-cell-note">Android BLE</span></td>
+                <td><span class="mtx-yes">✓</span><span class="mtx-cell-note">WinRT BLE</span></td>
+                <td><span class="mtx-road">Roadmap</span><span class="mtx-cell-note">BlueZ GATT</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Voice Move Input<span class="mtx-detail">Hands-free spoken algebraic moves</span></th>
+                <td><span class="mtx-yes">✓</span><span class="mtx-cell-note">Speech framework</span></td>
+                <td><span class="mtx-yes">✓</span><span class="mtx-cell-note">System STT</span></td>
+                <td><span class="mtx-yes">✓</span><span class="mtx-cell-note">Windows STT</span></td>
+                <td><span class="mtx-road">Roadmap</span><span class="mtx-cell-note">Local STT</span></td>
+              </tr>
+
+              <tr class="mtx-group"><td colspan="5">Platform-Native Ecosystem &amp; Ergonomics</td></tr>
+              <tr>
+                <th scope="row">Cloud &amp; System Services<span class="mtx-detail">OS-specific integrations</span></th>
+                <td class="mtx-native">iCloud Sync &amp; Drive backups · Game Center · Widgets · Live Activities · App Shortcuts &amp; Siri · Spotlight · Handoff · Scoresheet Vision OCR</td>
+                <td class="mtx-native">Play Asset Delivery engine packs · Auto Backup · <code>mallopt</code> Scudo memory release · <code>ACTION_SEND</code> share intents · Haptics &amp; reminders</td>
+                <td class="mtx-native">WinUI 3 native chrome &amp; window persistence · Credential Manager vault · Win32 power &amp; memory watchers · LAN firewall check</td>
+                <td class="mtx-native">GTK 4 / libadwaita window persistence · Blindfold TTS (<code>spd-say</code> / <code>espeak-ng</code>) · Keep Screen Awake · ACPI Battery-Power-Saver &amp; <code>/proc/meminfo</code> watchers</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="study-matrix-legend">
+          <span><strong class="mtx-yes">✓</strong> Shipped in pre-release</span>
+          <span><em class="mtx-road">Roadmap</em> Planned parity work (also cross-platform LAN broadcast, OCR &amp; desktop reminders)</span>
         </div>
 
         <div class="study-oss-band" id="beta">
@@ -532,8 +727,8 @@
           </div>
           <div style="display:flex;flex-direction:column;align-items:flex-end;gap:10px;">
             <span class="study-gpl-chip">GNU GPL v3.0</span>
-            <a href="https://github.com/vindhyadatascience/TepUI" rel="external" aria-label="Built with TepUI">
-              <img src="assets/built-with-tepui.svg" alt="Built with TepUI" height="28" style="display:block;" />
+            <a class="tepui-badge-link" href="https://github.com/vindhyadatascience/TepUI" rel="external" aria-label="Built with TepUI">
+              <img src="assets/built-with-tepui.svg?v=2" alt="Built with TepUI" width="193" height="28" style="display:block;" />
             </a>
           </div>
         </div>
@@ -542,10 +737,10 @@
   </section>
 
   <!-- Stats / By the numbers -->
-  <section class="study-section">
+  <section class="study-section" id="specs">
     <div class="study-layout">
       <div class="study-sidebar">
-        <span class="study-section-num">§VI</span>
+        <span class="study-section-num">§VII</span>
         <div class="study-sidebar-title">At a glance</div>
         <div class="study-sidebar-rule"></div>
         <p class="study-sidebar-meta">What ships inside the app.</p>
@@ -617,11 +812,16 @@
       <img class="nav-icon" src="assets/icon-32.png?v=2" alt="" width="28" height="28" />
       <span>© 2026 Jared Brewer · GPL-3.0</span>
     </div>
-    <div class="footer-links">
-      <a href="/">Home</a>
-      <a href="/docs/">Docs</a>
-      <a href="/privacy.html">Privacy Policy</a>
-      <a href="mailto:support@fianchettochess.app">support@fianchettochess.app</a>
+    <div class="footer-right">
+      <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="/docs/">Docs</a>
+        <a href="/privacy.html">Privacy Policy</a>
+        <a href="mailto:support@fianchettochess.app">support@fianchettochess.app</a>
+      </div>
+      <a class="tepui-badge-link" href="https://github.com/vindhyadatascience/TepUI" rel="external" aria-label="Built with TepUI">
+        <img src="assets/built-with-tepui.svg?v=2" alt="Built with TepUI" width="138" height="20" style="display:block;" />
+      </a>
     </div>
   </div>
   <div class="footer-fine">
@@ -630,7 +830,7 @@
       Fianchetto includes <a href="https://stockfishchess.org" rel="external">Stockfish</a>, the UCI chess engine by the Stockfish developers, derived from Glaurung 2.1 (GPL-3.0);
       <a href="https://github.com/CSSLab/maia3" rel="external">Maia&nbsp;3</a>, the human-like neural network chess engine by CSSLab, University of Toronto (AGPL-3.0, used with permission of the authors);
       and Reckless, the UCI chess engine by Arseniy Surkov (AGPL-3.0).
-      Cburnett piece graphics by Colin M.&nbsp;L. Burnett (CC BY-SA 3.0), Merida piece graphics (GPL-2.0+), and the opening book (CC0) come via <a href="https://lichess.org" rel="external">Lichess</a>, whose free APIs also power opening explorer, tablebase, and game import features. Inkwell, Crownline, Scandi, and Minimal are original piece sets commissioned for Fianchetto — © 2026 Jared Brewer, licensed <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="external license">CC BY-NC 4.0</a>; the board diagram on this page uses Inkwell.
+      Cburnett piece graphics by Colin M.&nbsp;L. Burnett (CC BY-SA 3.0), Merida and Leipzig piece graphics by Armando Hernandez Marroquin (GPL-2.0+ / freeware), MPChess by Maxime Chupin (GPL-3.0+), Staunty and Maestro by sadsnake1 (CC BY-NC-SA 4.0, used with permission), and the opening book (CC0) come via <a href="https://lichess.org" rel="external">Lichess</a>, whose free APIs also power opening explorer, tablebase, and game import features. Inkwell, Crownline, Scandi, and Minimal are original piece sets commissioned for Fianchetto — © 2026 Jared Brewer, licensed <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="external license">CC BY-NC 4.0</a>; the board diagram on this page uses Inkwell.
     </p>
     <p>
       Support for the Square&nbsp;Off Pro, Chessnut, ChessUp&nbsp;2, and Millennium eONE boards was developed by observing each board's publicly broadcast Bluetooth services with standard BLE tooling; no source code or assets from any of these manufacturers were used or derived. Square&nbsp;Off and Square&nbsp;Off Pro are trademarks of InfiVention Technologies Pvt.&nbsp;Ltd.; Chessnut and its board-model names are trademarks of Chessnut Technology Limited (Hong Kong); ChessUp and ChessUp&nbsp;2 are trademarks of Bryght&nbsp;Labs,&nbsp;Inc. (a Delaware corporation); Millennium and Millennium eONE are trademarks of MILLENNIUM&nbsp;2000&nbsp;GmbH. Fianchetto is not affiliated with, endorsed by, or sponsored by any of these manufacturers.

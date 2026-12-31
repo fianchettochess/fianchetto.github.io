@@ -1,30 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="136" height="20" viewBox="0 0 136 20" role="img" aria-label="Built with TepUI">
+<svg xmlns="http://www.w3.org/2000/svg" width="138" height="20" viewBox="0 0 138 20" role="img" aria-label="Built with TepUI">
   <title>Built with TepUI</title>
   <defs>
     <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#2b6a86"/>
-      <stop offset=".45" stop-color="#e2795c"/>
-      <stop offset="1" stop-color="#f6c573"/>
+      <stop offset="0" stop-color="#2c5e74"/>
+      <stop offset=".48" stop-color="#db805e"/>
+      <stop offset="1" stop-color="#f0c17a"/>
     </linearGradient>
     <linearGradient id="dusk" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#ee9462"/>
-      <stop offset="1" stop-color="#f6c573"/>
+      <stop offset="0" stop-color="#df865c"/>
+      <stop offset="1" stop-color="#efb872"/>
     </linearGradient>
-    <clipPath id="badge"><rect width="136" height="20" rx="4"/></clipPath>
-    <clipPath id="tile"><rect x="5" y="3" width="14" height="14" rx="3"/></clipPath>
+    <clipPath id="badge"><rect width="138" height="20" rx="4"/></clipPath>
+    <clipPath id="tile"><rect x="4.5" y="3" width="14" height="14" rx="3.2"/></clipPath>
   </defs>
   <g clip-path="url(#badge)">
-    <path fill="#14262f" d="M0 0h85v20H0z"/>
-    <path fill="url(#dusk)" d="M85 0h51v20H85z"/>
+    <path fill="#16232e" d="M0 0h85v20H0z"/>
+    <path fill="url(#dusk)" d="M85 0h53v20H85z"/>
   </g>
   <g clip-path="url(#tile)">
-    <path fill="url(#sky)" d="M5 3h14v14H5z"/>
-    <path fill="#14262f" d="M4 17l3.4-6.2h8.2L20 17zM7.5 4.8l2.2 1.3 2.3.1-2 .8.5 1.9-1.5-1.6-1.7-.1.9-.7z"/>
-    <path fill="#8a5a3c" d="M12.6 10.8h3L20 17h-5.6z"/>
-    <path fill="#fbeeda" d="M4 15.2c3-1.6 5 .6 8-.2s5-1.4 8-.6V18H4z"/>
+    <path fill="url(#sky)" d="M4.5 3h14v14h-14z"/>
+    <path fill="#16232e" d="M7.1 4.4c1.1.7 1.9 1.3 2.5 2.1.6-.1 1.1.1 1.4.4l-.6.4c.5.7.9 1.5 1.2 2.4-.7-.5-1.4-1.2-2.0-1.9l-1.2.6.4-.8-1.1-.1.9-.6C8.1 6.1 7.6 5.3 7.1 4.4z"/>
+    <path fill="#1c2a33" d="M4 17l2.9-6.4 5.1-.1 1.1 6.5z"/>
+    <path fill="#7f5942" d="M12.0 10.5l3.6.3 3.2 6.2h-5.7z"/>
+    <path fill="#52463f" d="M6.9 10.6l5.1-.1 3.6.3-1.4.6-4.5-.1z"/>
+    <path fill="#e8e1d2" d="M4 14.9c2.5-1.1 4.4.3 7.3-.4 2.5-.6 4.7-1.1 7.5-.2V17.5H4z"/>
   </g>
-  <g font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="11">
-    <text x="25" y="14" fill="#fff" textLength="53">built with</text>
-    <text x="92" y="14" fill="#14262f" font-weight="bold" textLength="37">TepUI</text>
+  <rect x="4.75" y="3.25" width="13.5" height="13.5" rx="3" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width=".5"/>
+  <rect x=".375" y=".375" width="137.25" height="19.25" rx="3.625" fill="none" stroke="#fff" stroke-opacity=".14" stroke-width=".75"/>
+  <g font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="10.5" text-anchor="middle">
+    <text x="51.5" y="13.7" fill="#f3efe6">built with</text>
+    <text x="111.5" y="13.7" fill="#14202a" font-weight="bold">TepUI</text>
   </g>
 </svg>
