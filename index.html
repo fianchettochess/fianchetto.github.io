@@ -26,7 +26,8 @@
   <link rel="apple-touch-icon" href="assets/icon-512.png?v=2" />
   <link rel="stylesheet" href="styles.css" />
   <link rel="stylesheet" href="assets/fonts/fonts.css" />
-  <link rel="stylesheet" href="study.css?v=5" />
+  <link rel="stylesheet" href="study.css?v=6" />
+  <script src="fluidity.js?v=1" defer></script>
   <title>Fianchetto — Offline Chess Study App (Stockfish, Maia 3, Reckless)</title>
   <script type="application/ld+json">
   {
@@ -311,7 +312,7 @@
   </section>
 
   <!-- ═══════════════════════════════════════════════════════════════
-       §II — IN ACTION (REAL SCREENSHOTS)
+       §II — IN ACTION (INTERACTIVE PLATFORM FLUIDITY STAGE)
   ════════════════════════════════════════════════════════════════ -->
   <section class="study-section" id="screenshots">
     <div class="study-layout">
@@ -319,164 +320,417 @@
         <span class="study-section-num">§II</span>
         <div class="study-sidebar-title">In Action</div>
         <div class="study-sidebar-rule"></div>
-        <p class="study-sidebar-meta">Actual captures across desktop, tablet, foldable, and mobile devices.</p>
+        <p class="study-sidebar-meta">One shared SwiftUI codebase rendered natively across desktop, tablet, foldable, and mobile.</p>
       </div>
-      <div>
+      <div class="study-screenshots-col">
         <h2 class="study-section-title">One shared core, native on every screen.</h2>
-        <p class="study-gallery-intro">Fianchetto adapts its layout to each platform — full split-view workbenches on macOS, Linux (GTK 4 / libadwaita), iPadOS, Android tablets, and foldables, Liquid Glass panels on iOS, and Material 3 Jetpack Compose on Android via <a href="https://github.com/vindhyadatascience/TepUI" rel="external">TepUI</a>.</p>
+        <p class="study-gallery-intro">Switch platforms below to watch the exact same Evergreen Game position (<code>21.&nbsp;Qxd7+!!</code>) transform natively across macOS Liquid Glass, Windows&nbsp;11 WinUI&nbsp;3, and Linux GTK&nbsp;4 / libadwaita — alongside iPadOS, iPhone, and Material&nbsp;3 Jetpack Compose on Android via <a href="https://github.com/vindhyadatascience/TepUI" rel="external">TepUI</a>.</p>
 
-        <!-- Featured desktop plate: macOS -->
-        <figure class="study-gallery-plate study-gallery-plate-featured">
-          <div class="study-gallery-stage">
-            <img class="study-gallery-img study-gallery-img-mac"
-                 src="assets/screenshots/macos-analysis.webp"
-                 alt="Fianchetto on macOS 27.3 in Liquid Glass dark mode showing live three-engine analysis of Anderssen vs Dufresne with Stockfish, Maia, and Reckless arrows and three evaluation bars"
-                 width="1600" height="988" loading="lazy" decoding="async" />
+        <div class="fluidity-stage-root" id="fluidity-stage" data-autoplay="6500">
+
+          <!-- Segmented Platform Switcher with Animated Sliding Pill -->
+          <div class="fluidity-bar">
+            <div class="fluidity-tablist" role="tablist" aria-label="Choose platform">
+              <div class="fluidity-pill" aria-hidden="true"></div>
+              <button type="button" class="fluidity-tab is-active" id="tab-macos" role="tab" aria-selected="true" aria-controls="panel-macos" tabindex="0">
+                <span class="fluidity-tab-name">macOS</span>
+                <span class="fluidity-tab-sub">Liquid Glass</span>
+              </button>
+              <button type="button" class="fluidity-tab" id="tab-windows" role="tab" aria-selected="false" aria-controls="panel-windows" tabindex="-1">
+                <span class="fluidity-tab-name">Windows</span>
+                <span class="fluidity-tab-sub">WinUI 3</span>
+              </button>
+              <button type="button" class="fluidity-tab" id="tab-linux" role="tab" aria-selected="false" aria-controls="panel-linux" tabindex="-1">
+                <span class="fluidity-tab-name">Linux</span>
+                <span class="fluidity-tab-sub">GTK 4</span>
+              </button>
+              <button type="button" class="fluidity-tab" id="tab-ipad" role="tab" aria-selected="false" aria-controls="panel-ipad" tabindex="-1">
+                <span class="fluidity-tab-name">iPad &amp; Duo</span>
+                <span class="fluidity-tab-sub">iPadOS / iOS</span>
+              </button>
+              <button type="button" class="fluidity-tab" id="tab-iphone" role="tab" aria-selected="false" aria-controls="panel-iphone" tabindex="-1">
+                <span class="fluidity-tab-name">iPhone</span>
+                <span class="fluidity-tab-sub">iOS 27</span>
+              </button>
+              <button type="button" class="fluidity-tab" id="tab-android" role="tab" aria-selected="false" aria-controls="panel-android" tabindex="-1">
+                <span class="fluidity-tab-name">Android</span>
+                <span class="fluidity-tab-sub">Material 3</span>
+              </button>
+            </div>
           </div>
-          <figcaption class="study-gallery-caption">
-            <span class="study-gallery-platform">macOS 27.3 · Native SwiftUI · Liquid Glass Dark Mode</span>
-            <span class="study-gallery-title">Three-engine live analysis on desktop</span>
-            <span class="study-gallery-desc">Sidebar navigation, three evaluation bars (Maia, Stockfish, Reckless), annotated move list, and all three engines running side by side locally.</span>
-          </figcaption>
-        </figure>
 
-        <!-- Tablet & foldable pair -->
-        <div class="study-gallery-pair">
-          <figure class="study-gallery-plate">
-            <div class="study-gallery-stage">
-              <img class="study-gallery-img study-gallery-img-tablet"
-                   src="assets/screenshots/duo-review.webp"
-                   alt="Fianchetto unfolded on iPhone Duo showing dual-pane Game Review with board on the left and 86.5% vs 83.1% accuracy cards, Verify with Reckless, and evaluation graph on the right"
-                   width="1426" height="1003" loading="lazy" decoding="async" />
+          <!-- Editorial Stage Plate -->
+          <div class="fluidity-plate">
+            <div class="fluidity-header">
+              <div class="fluidity-meta">
+                <div class="fluidity-meta-top">
+                  <span class="fluidity-platform-name">macOS 27.3</span>
+                  <span class="fluidity-toolkit-badge">SwiftUI · Liquid Glass</span>
+                </div>
+                <p class="fluidity-meta-desc">Same 21. Qxd7+!! Evergreen Game position rendered natively in Liquid Glass dark mode with three live engines and multi-board tabs.</p>
+              </div>
+              <div class="fluidity-header-actions">
+                <div class="fluidity-subtabs" role="group" aria-label="Platform screen views" hidden></div>
+                <div class="fluidity-controls">
+                  <span class="fluidity-counter" aria-live="polite" aria-atomic="true">01 / 06</span>
+                  <button type="button" class="fluidity-play-btn" aria-pressed="false" aria-label="Pause slideshow" title="Pause auto-advance">
+                    <svg class="fluidity-icon-pause" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true">
+                      <rect x="3.5" y="2.5" width="3" height="11" rx="0.7" fill="currentColor"></rect>
+                      <rect x="9.5" y="2.5" width="3" height="11" rx="0.7" fill="currentColor"></rect>
+                    </svg>
+                    <svg class="fluidity-icon-play" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true">
+                      <path d="M4 2.8v10.4L13 8 4 2.8z" fill="currentColor"></path>
+                    </svg>
+                  </button>
+                </div>
+              </div>
             </div>
-            <figcaption class="study-gallery-caption">
-              <span class="study-gallery-platform">iOS 27.3 · Foldable (iPhone Duo)</span>
-              <span class="study-gallery-title">Dual-pane Game Review &amp; consensus check</span>
-              <span class="study-gallery-desc">Board on the left; per-side accuracy, Reckless verification, evaluation graph, and move quizzes on the right.</span>
-            </figcaption>
-          </figure>
 
-          <figure class="study-gallery-plate">
-            <div class="study-gallery-stage">
-              <img class="study-gallery-img study-gallery-img-tablet"
-                   src="assets/screenshots/ipad-repertoire.webp"
-                   alt="Fianchetto on 13-inch iPad showing the full training sidebar, multi-board tabs, and Evans Gambit opening repertoire builder"
-                   width="1050" height="1400" loading="lazy" decoding="async" />
+            <!-- Subtle Auto-Advance Progress Hairline -->
+            <div class="fluidity-progress-track" aria-hidden="true">
+              <div class="fluidity-progress-fill"></div>
             </div>
-            <figcaption class="study-gallery-caption">
-              <span class="study-gallery-platform">iPadOS 27.3 · iPad 13&Prime;</span>
-              <span class="study-gallery-title">Opening Repertoire Studio</span>
-              <span class="study-gallery-desc">Full split-view sidebar, multi-board tabs, live move recording, and unfinished-line gap alerts.</span>
-            </figcaption>
-          </figure>
-        </div>
 
-        <!-- Linux desktop pair: GTK 4 / libadwaita -->
-        <div class="study-gallery-pair-even">
-          <figure class="study-gallery-plate">
-            <div class="study-gallery-stage">
-              <img class="study-gallery-img study-gallery-img-desktop"
-                   src="assets/screenshots/linux-analysis.webp"
-                   alt="Fianchetto on Linux running native GTK 4 and libadwaita showing live three-engine analysis with Stockfish 19, Maia 3 ONNX, Reckless, three evaluation bars, and interactive evaluation graph"
-                   width="1430" height="890" loading="lazy" decoding="async" />
+            <!-- Animated Zero-Jump Stage Viewport -->
+            <div class="fluidity-viewport">
+              <button type="button" class="fluidity-nav-btn fluidity-prev" aria-label="Previous platform">
+                <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true">
+                  <path d="M12.5 4.5L7 10l5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+              </button>
+
+              <div class="fluidity-panels">
+                <!-- 1. macOS -->
+                <div class="fluidity-panel is-active"
+                     id="panel-macos"
+                     role="tabpanel"
+                     aria-labelledby="tab-macos"
+                     aria-hidden="false"
+                     tabindex="0"
+                     data-platform="macOS 27.3"
+                     data-toolkit="SwiftUI · Liquid Glass"
+                     data-desc="Same 21. Qxd7+!! Evergreen Game position rendered natively in Liquid Glass dark mode with three live engines and multi-board tabs."
+                     data-footer="Anderssen vs. Dufresne (1852) · 21. Qxd7+!! · Stockfish 19, Maia 3 &amp; Reckless">
+                  <div class="fluidity-single-wrap">
+                    <button type="button" class="fluidity-shot-btn fluidity-shot-desktop"
+                            data-zoom-caption="macOS 27.3 (SwiftUI · Liquid Glass Dark Mode) — Live three-engine analysis of Anderssen vs. Dufresne after 21. Qxd7+!! with Stockfish 19, Maia 3, Reckless, and multi-board tabs."
+                            aria-label="Zoom macOS screenshot">
+                      <img class="fluidity-img fluidity-img-mac"
+                           src="assets/screenshots/macos-analysis.webp"
+                           alt="Fianchetto on macOS 27.3 in Liquid Glass dark mode showing live three-engine analysis of Anderssen vs Dufresne at 21. Qxd7+ with Stockfish, Maia, and Reckless arrows and three evaluation bars"
+                           width="1600" height="988" loading="eager" decoding="async" />
+                    </button>
+                  </div>
+                </div>
+
+                <!-- 2. Windows 11 -->
+                <div class="fluidity-panel"
+                     id="panel-windows"
+                     role="tabpanel"
+                     aria-labelledby="tab-windows"
+                     aria-hidden="true"
+                     tabindex="-1"
+                     data-platform="Windows 11"
+                     data-toolkit="WinUI 3 · Mica · TepUI"
+                     data-desc="The exact same 21. Qxd7+!! position with native WinUI 3 NavigationView, classic desktop menu bar, and Mica translucency."
+                     data-footer="Anderssen vs. Dufresne (1852) · 21. Qxd7+!! · WinUI 3 Live Analysis">
+                  <div class="fluidity-subviews">
+                    <div class="fluidity-subview is-sub-active"
+                         data-sub-label="Live Analysis"
+                         data-sub-desc="The exact same 21. Qxd7+!! position with native WinUI 3 NavigationView, classic desktop menu bar, and Mica translucency."
+                         data-sub-footer="Anderssen vs. Dufresne (1852) · 21. Qxd7+!! · WinUI 3 Live Analysis">
+                      <button type="button" class="fluidity-shot-btn fluidity-shot-desktop"
+                              data-zoom-caption="Windows 11 (WinUI 3 · Mica · TepUI) — Live three-engine analysis of Anderssen vs. Dufresne at 21. Qxd7+!! with native WinUI 3 sidebar, menu bar, Stockfish 19, Maia 3 ONNX, and Reckless."
+                              aria-label="Zoom Windows Live Analysis screenshot">
+                        <img class="fluidity-img fluidity-img-desktop"
+                             src="assets/screenshots/windows-analysis.webp"
+                             alt="Fianchetto on Windows 11 running native WinUI 3 and Mica showing live three-engine analysis of Anderssen vs Dufresne at 21. Qxd7+ with Stockfish 19, Maia 3 ONNX, and Reckless"
+                             width="1600" height="1000" loading="lazy" decoding="async" />
+                      </button>
+                    </div>
+                    <div class="fluidity-subview"
+                         data-sub-label="Game Review"
+                         data-sub-desc="Native WinUI 3 Game Review with per-side accuracy cards (86.8% vs 84.8%), Verify with Reckless, evaluation graph, and move quizzes."
+                         data-sub-footer="Windows 11 · Game Review &amp; Reckless Consensus Verification">
+                      <button type="button" class="fluidity-shot-btn fluidity-shot-desktop"
+                              data-zoom-caption="Windows 11 (WinUI 3 · Mica · TepUI) — Game Review panel showing 86.8% vs 84.8% accuracy cards, Verify with Reckless, evaluation graph, and critical moments."
+                              aria-label="Zoom Windows Game Review screenshot">
+                        <img class="fluidity-img fluidity-img-desktop"
+                             src="assets/screenshots/windows-review.webp"
+                             alt="Fianchetto Game Review on Windows 11 WinUI 3 showing 86.8% vs 84.8% accuracy cards, Verify with Reckless, and evaluation graph"
+                             width="1600" height="1000" loading="lazy" decoding="async" />
+                      </button>
+                    </div>
+                    <div class="fluidity-subview"
+                         data-sub-label="Statistics"
+                         data-sub-desc="Library-wide Statistics on Windows 11 with win-rate breakdown, color split, phase accuracy, and 5-move window charts."
+                         data-sub-footer="Windows 11 · Library Statistics, Period Recaps &amp; Insight Queries">
+                      <button type="button" class="fluidity-shot-btn fluidity-shot-desktop"
+                              data-zoom-caption="Windows 11 (WinUI 3 · Mica · TepUI) — Library Statistics showing overall win rate, color split, 86.8% accuracy, phase breakdown, and move-number accuracy bars."
+                              aria-label="Zoom Windows Statistics screenshot">
+                        <img class="fluidity-img fluidity-img-desktop"
+                             src="assets/screenshots/windows-stats.webp"
+                             alt="Fianchetto Statistics view on Windows 11 WinUI 3 showing overall win rate, color split, 86.8% accuracy, phase breakdown, and move-number chart"
+                             width="1600" height="1000" loading="lazy" decoding="async" />
+                      </button>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 3. Linux -->
+                <div class="fluidity-panel"
+                     id="panel-linux"
+                     role="tabpanel"
+                     aria-labelledby="tab-linux"
+                     aria-hidden="true"
+                     tabindex="-1"
+                     data-platform="Linux"
+                     data-toolkit="GTK 4 · libadwaita · TepUI"
+                     data-desc="The same 21. Qxd7+!! Evergreen Game position rendered natively in GTK 4 &amp; libadwaita with AdwHeaderBar tabs and local ONNX Maia 3."
+                     data-footer="Anderssen vs. Dufresne (1852) · 21. Qxd7+!! · GTK 4 / libadwaita">
+                  <div class="fluidity-subviews">
+                    <div class="fluidity-subview is-sub-active"
+                         data-sub-label="Live Analysis"
+                         data-sub-desc="The same 21. Qxd7+!! Evergreen Game position rendered natively in GTK 4 &amp; libadwaita with AdwHeaderBar tabs and local ONNX Maia 3."
+                         data-sub-footer="Anderssen vs. Dufresne (1852) · 21. Qxd7+!! · GTK 4 / libadwaita">
+                      <button type="button" class="fluidity-shot-btn fluidity-shot-desktop"
+                              data-zoom-caption="Linux (GTK 4 · libadwaita · TepUI) — Live three-engine analysis of Anderssen vs. Dufresne at 21. Qxd7+!! with Stockfish 19, Maia 3 ONNX Runtime, Reckless, and live evaluation graph."
+                              aria-label="Zoom Linux Live Analysis screenshot">
+                        <img class="fluidity-img fluidity-img-desktop"
+                             src="assets/screenshots/linux-analysis.webp"
+                             alt="Fianchetto on Linux running native GTK 4 and libadwaita showing live three-engine analysis at 21. Qxd7+ with Stockfish 19, Maia 3 ONNX, Reckless, three evaluation bars, and interactive evaluation graph"
+                             width="1430" height="890" loading="lazy" decoding="async" />
+                      </button>
+                    </div>
+                    <div class="fluidity-subview"
+                         data-sub-label="Statistics"
+                         data-sub-desc="Library-wide Statistics rendered in native GTK 4 with win rates, color splits, phase breakdowns, Period Recaps, and Insight Queries."
+                         data-sub-footer="Linux · Native GTK 4 Statistics &amp; 5-Move Accuracy Windows">
+                      <button type="button" class="fluidity-shot-btn fluidity-shot-desktop"
+                              data-zoom-caption="Linux (GTK 4 · libadwaita · TepUI) — Statistics view showing overall win rate, color split, 86.8% accuracy, phase breakdown, and 5-move window accuracy chart."
+                              aria-label="Zoom Linux Statistics screenshot">
+                        <img class="fluidity-img fluidity-img-desktop"
+                             src="assets/screenshots/linux-stats.webp"
+                             alt="Fianchetto Statistics view on Linux GTK 4 showing overall win rate, color split, 86.8% accuracy, phase breakdown, and 5-move window accuracy chart"
+                             width="1430" height="890" loading="lazy" decoding="async" />
+                      </button>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 4. iPad & iPhone Duo -->
+                <div class="fluidity-panel"
+                     id="panel-ipad"
+                     role="tabpanel"
+                     aria-labelledby="tab-ipad"
+                     aria-hidden="true"
+                     tabindex="-1"
+                     data-platform="iPad &amp; iPhone Duo"
+                     data-toolkit="iPadOS / iOS 27 · Liquid Glass"
+                     data-desc="Dual-pane Game Review unfolded on iPhone Duo alongside the 13-inch iPad Opening Repertoire Studio with split-view sidebar and multi-board tabs."
+                     data-footer="iPhone Duo Dual-Pane Game Review · iPad 13″ Opening Repertoire Studio">
+                  <div class="fluidity-pair fluidity-pair-tablet">
+                    <button type="button" class="fluidity-shot-btn fluidity-shot-tablet-wide"
+                            data-zoom-caption="iPhone Duo (iOS 27.3 · Liquid Glass) — Unfolded dual-pane Game Review with board on the left and accuracy cards (86.5% vs 83.1%), Verify with Reckless, and evaluation graph on the right."
+                            aria-label="Zoom iPhone Duo screenshot">
+                      <img class="fluidity-img fluidity-img-tablet"
+                           src="assets/screenshots/duo-review.webp"
+                           alt="Fianchetto unfolded on iPhone Duo showing dual-pane Game Review with board on the left and 86.5% vs 83.1% accuracy cards, Verify with Reckless, and evaluation graph on the right"
+                           width="1426" height="1003" loading="lazy" decoding="async" />
+                      <span class="fluidity-shot-tag">iPhone Duo · Game Review</span>
+                    </button>
+                    <button type="button" class="fluidity-shot-btn fluidity-shot-tablet-tall"
+                            data-zoom-caption="iPad 13″ (iPadOS 27.3 · Liquid Glass) — Opening Repertoire Studio with full split-view sidebar, multi-board tabs, live move recording, and unfinished-line gap alerts."
+                            aria-label="Zoom iPad 13-inch screenshot">
+                      <img class="fluidity-img fluidity-img-tablet"
+                           src="assets/screenshots/ipad-repertoire.webp"
+                           alt="Fianchetto on 13-inch iPad showing the full training sidebar, multi-board tabs, and Evans Gambit opening repertoire builder"
+                           width="1050" height="1400" loading="lazy" decoding="async" />
+                      <span class="fluidity-shot-tag">iPad 13&Prime; · Repertoire Studio</span>
+                    </button>
+                  </div>
+                </div>
+
+                <!-- 5. iPhone -->
+                <div class="fluidity-panel"
+                     id="panel-iphone"
+                     role="tabpanel"
+                     aria-labelledby="tab-iphone"
+                     aria-hidden="true"
+                     tabindex="-1"
+                     data-platform="iPhone"
+                     data-toolkit="iOS 27 · Liquid Glass"
+                     data-desc="The same three-engine workbench condensed for one-handed study — Liquid Glass analysis drawer on the left, personalized Training Hub on the right."
+                     data-footer="iPhone 6.9″ · Live Analysis Sheet &amp; Today's Study Mix">
+                  <div class="fluidity-pair fluidity-pair-phones">
+                    <button type="button" class="fluidity-shot-btn fluidity-shot-phone"
+                            data-zoom-caption="iPhone (iOS 27.3 · Liquid Glass) — Live analysis sheet with three evaluation bars (Maia, Stockfish, Reckless), multi-colored engine arrows, and Liquid Glass engine drawer."
+                            aria-label="Zoom iPhone Live Analysis screenshot">
+                      <img class="fluidity-img fluidity-img-phone"
+                           src="assets/screenshots/iphone-analysis.webp"
+                           alt="Fianchetto on iPhone 6.9-inch showing three evaluation bars, multi-colored engine arrows, and the Liquid Glass engine drawer with Maia 1500 and Stockfish depth 18"
+                           width="660" height="1434" loading="lazy" decoding="async" />
+                      <span class="fluidity-shot-tag">Live Analysis Sheet</span>
+                    </button>
+                    <button type="button" class="fluidity-shot-btn fluidity-shot-phone"
+                            data-zoom-caption="iPhone (iOS 27.3 · Liquid Glass) — Training Hub showing Today's Study Mix, Puzzles, Tactics, Close Calls, Combinations, Traps, Punish, Openings, and Turning Points."
+                            aria-label="Zoom iPhone Training Hub screenshot">
+                      <img class="fluidity-img fluidity-img-phone"
+                           src="assets/screenshots/iphone-train.webp"
+                           alt="Fianchetto Training Hub on iPhone showing Today's Study Mix, Puzzles, Tactics, Close Calls, Combinations, Traps, Punish, Openings, Turning Points, and Middlegame"
+                           width="660" height="1434" loading="lazy" decoding="async" />
+                      <span class="fluidity-shot-tag">Training Hub &amp; Study Mix</span>
+                    </button>
+                  </div>
+                </div>
+
+                <!-- 6. Android -->
+                <div class="fluidity-panel"
+                     id="panel-android"
+                     role="tabpanel"
+                     aria-labelledby="tab-android"
+                     aria-hidden="true"
+                     tabindex="-1"
+                     data-platform="Android"
+                     data-toolkit="Material 3 · Jetpack Compose · TepUI"
+                     data-desc="Full sidebar navigation and dual-pane Game Review on Android tablets, plus native Material 3 phone screens for Repertoire and Play vs. Engine."
+                     data-footer="Android Tablet · Material 3 Jetpack Compose Dual-Pane Review">
+                  <div class="fluidity-subviews">
+                    <div class="fluidity-subview is-sub-active"
+                         data-sub-label="Tablet Review"
+                         data-sub-desc="Full sidebar navigation and dual-pane Game Review on Android tablets, rendered natively in Material 3 Jetpack Compose via TepUI."
+                         data-sub-footer="Android Tablet · Material 3 Jetpack Compose Dual-Pane Review">
+                      <button type="button" class="fluidity-shot-btn fluidity-shot-desktop"
+                              data-zoom-caption="Android Tablet (Material 3 · Jetpack Compose · TepUI) — Dual-pane Game Review with sidebar navigation, interactive board, 86.8% vs 84.8% accuracy cards, Verify with Reckless, and evaluation graph."
+                              aria-label="Zoom Android Tablet screenshot">
+                        <img class="fluidity-img fluidity-img-tablet"
+                             src="assets/screenshots/android-tablet-review.webp"
+                             alt="Fianchetto on an Android tablet running native Material 3 Jetpack Compose showing sidebar navigation, chessboard, and Game Review with 86.8% vs 84.8% accuracy cards, Verify with Reckless, and evaluation graph"
+                             width="1600" height="900" loading="lazy" decoding="async" />
+                      </button>
+                    </div>
+                    <div class="fluidity-subview"
+                         data-sub-label="Phone Views"
+                         data-sub-desc="Native Material 3 phone views — Opening Repertoire &amp; Readiness alongside Play vs. Engine with Maia, Stockfish, and Reckless in Standard or Chess960."
+                         data-sub-footer="Android Phone · Material 3 Repertoire &amp; Play vs. Three Engines">
+                      <div class="fluidity-pair fluidity-pair-phones">
+                        <button type="button" class="fluidity-shot-btn fluidity-shot-phone"
+                                data-zoom-caption="Android Phone (Material 3 · Jetpack Compose · TepUI) — White and Black opening repertoires, Readiness, Practice, Unfinished Lines, Weak Prepared Moves, and Deviations."
+                                aria-label="Zoom Android Phone Repertoire screenshot">
+                          <img class="fluidity-img fluidity-img-phone"
+                               src="assets/screenshots/android-repertoire.webp"
+                               alt="Fianchetto on Android running native Material 3 Jetpack Compose showing White and Black repertoires, Readiness, Practice, Unfinished Lines, Weak Prepared Moves, and Deviations"
+                               width="660" height="1430" loading="lazy" decoding="async" />
+                          <span class="fluidity-shot-tag">Repertoire &amp; Readiness</span>
+                        </button>
+                        <button type="button" class="fluidity-shot-btn fluidity-shot-phone"
+                                data-zoom-caption="Android Phone (Material 3 · Jetpack Compose · TepUI) — Play vs. Engine setup with Maia, Stockfish, and Reckless opponent cards, Standard / Chess960 toggle, and 1500 Elo slider."
+                                aria-label="Zoom Android Phone Play screenshot">
+                          <img class="fluidity-img fluidity-img-phone"
+                               src="assets/screenshots/android-play.webp"
+                               alt="Fianchetto Play vs Engine setup screen on Android Material 3 Jetpack Compose showing Maia, Stockfish, and Reckless opponent cards, Standard and Chess960 toggle, and 1500 Elo slider"
+                               width="900" height="1599" loading="lazy" decoding="async" />
+                          <span class="fluidity-shot-tag">Play vs. Three Engines</span>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <button type="button" class="fluidity-nav-btn fluidity-next" aria-label="Next platform">
+                <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true">
+                  <path d="M7.5 4.5L13 10l-5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+              </button>
             </div>
-            <figcaption class="study-gallery-caption">
-              <span class="study-gallery-platform">Linux · GTK 4 / libadwaita · TepUI</span>
-              <span class="study-gallery-title">Three-engine live analysis on Linux</span>
-              <span class="study-gallery-desc">Stockfish 19, Maia 3 (ONNX Runtime), and Reckless running locally alongside three eval bars and the evaluation graph.</span>
-            </figcaption>
-          </figure>
 
-          <figure class="study-gallery-plate">
-            <div class="study-gallery-stage">
-              <img class="study-gallery-img study-gallery-img-desktop"
-                   src="assets/screenshots/linux-stats.webp"
-                   alt="Fianchetto Statistics view on Linux GTK 4 showing overall win rate, color split, 86.8% accuracy, phase breakdown, and 5-move window accuracy chart"
-                   width="1430" height="890" loading="lazy" decoding="async" />
+            <!-- Stage Footer Caption & Zoom Hint -->
+            <div class="fluidity-stage-footer">
+              <span class="fluidity-footer-caption">Anderssen vs. Dufresne (1852) · 21. Qxd7+!! · Stockfish 19, Maia 3 &amp; Reckless</span>
+              <span class="fluidity-footer-hint">Click image to zoom · &larr; &rarr; keys</span>
             </div>
-            <figcaption class="study-gallery-caption">
-              <span class="study-gallery-platform">Linux · GTK 4 / libadwaita · TepUI</span>
-              <span class="study-gallery-title">Library-wide Statistics &amp; accuracy trends</span>
-              <span class="study-gallery-desc">Color, phase, and 5-move window accuracy breakdowns, Period Recaps, and Insight Queries in native GTK 4.</span>
-            </figcaption>
-          </figure>
-        </div>
-
-        <!-- Android tablet wide plate: Material 3 Jetpack Compose -->
-        <figure class="study-gallery-plate study-gallery-plate-featured study-gallery-wide">
-          <div class="study-gallery-stage">
-            <img class="study-gallery-img study-gallery-img-tablet"
-                 src="assets/screenshots/android-tablet-review.webp"
-                 alt="Fianchetto on an Android tablet running native Material 3 Jetpack Compose showing sidebar navigation, chessboard, and Game Review with 86.8% vs 84.8% accuracy cards, Verify with Reckless, and evaluation graph"
-                 width="1600" height="900" loading="lazy" decoding="async" />
           </div>
-          <figcaption class="study-gallery-caption">
-            <span class="study-gallery-platform">Android Tablet · Material 3 Jetpack Compose · TepUI</span>
-            <span class="study-gallery-title">Dual-pane Game Review on Android tablets</span>
-            <span class="study-gallery-desc">Full sidebar navigation, interactive board, per-side accuracy cards, Reckless consensus verification, and evaluation graph rendered natively in Material 3.</span>
-          </figcaption>
-        </figure>
 
-        <!-- Mobile phone quartet: iOS 27.3 + Android -->
-        <div class="study-gallery-phones">
-          <figure class="study-gallery-plate">
-            <div class="study-gallery-stage">
-              <img class="study-gallery-img study-gallery-img-phone"
-                   src="assets/screenshots/iphone-analysis.webp"
-                   alt="Fianchetto on iPhone 6.9-inch showing three evaluation bars, multi-colored engine arrows, and the Liquid Glass engine drawer with Maia 1500 and Stockfish depth 18"
-                   width="660" height="1434" loading="lazy" decoding="async" />
-            </div>
-            <figcaption class="study-gallery-caption">
-              <span class="study-gallery-platform">iOS 27.3 · iPhone</span>
-              <span class="study-gallery-title">Live analysis sheet</span>
-              <span class="study-gallery-desc">Three eval bars (Maia, Stockfish, Reckless) with Liquid Glass controls.</span>
-            </figcaption>
-          </figure>
-
-          <figure class="study-gallery-plate">
-            <div class="study-gallery-stage">
-              <img class="study-gallery-img study-gallery-img-phone"
-                   src="assets/screenshots/iphone-train.webp"
-                   alt="Fianchetto Training Hub on iPhone showing Today's Study Mix, Puzzles, Tactics, Close Calls, Combinations, Traps, Punish, Openings, Turning Points, and Middlegame"
-                   width="660" height="1434" loading="lazy" decoding="async" />
-            </div>
-            <figcaption class="study-gallery-caption">
-              <span class="study-gallery-platform">iOS 27.3 · iPhone</span>
-              <span class="study-gallery-title">Training Hub &amp; Study Mix</span>
-              <span class="study-gallery-desc">Due drills mined from your own games across every phase.</span>
-            </figcaption>
-          </figure>
-
-          <figure class="study-gallery-plate">
-            <div class="study-gallery-stage">
-              <img class="study-gallery-img study-gallery-img-phone"
-                   src="assets/screenshots/android-repertoire.webp"
-                   alt="Fianchetto on Android running native Material 3 Jetpack Compose showing White and Black repertoires, Readiness, Practice, Unfinished Lines, Weak Prepared Moves, and Deviations"
-                   width="660" height="1430" loading="lazy" decoding="async" />
-            </div>
-            <figcaption class="study-gallery-caption">
-              <span class="study-gallery-platform">Android · Phone · Material 3</span>
-              <span class="study-gallery-title">Repertoire &amp; Readiness</span>
-              <span class="study-gallery-desc">Native Jetpack Compose UI with chapters, audits, and deviation checks.</span>
-            </figcaption>
-          </figure>
-
-          <figure class="study-gallery-plate">
-            <div class="study-gallery-stage">
-              <img class="study-gallery-img study-gallery-img-phone"
-                   src="assets/screenshots/android-play.webp"
-                   alt="Fianchetto Play vs Engine setup screen on Android Material 3 Jetpack Compose showing Maia, Stockfish, and Reckless opponent cards, Standard and Chess960 toggle, and 1500 Elo slider"
-                   width="900" height="1599" loading="lazy" decoding="async" />
-            </div>
-            <figcaption class="study-gallery-caption">
-              <span class="study-gallery-platform">Android · Phone · Material 3</span>
-              <span class="study-gallery-title">Play vs three engines</span>
-              <span class="study-gallery-desc">Spar against Maia, Stockfish, or Reckless in Standard or Chess960.</span>
-            </figcaption>
-          </figure>
+          <!-- Thumbnail Filmstrip for Instant Jumping -->
+          <div class="fluidity-filmstrip" aria-label="Platform preview filmstrip">
+            <button type="button" class="fluidity-thumb is-active" aria-current="true" aria-label="Show macOS">
+              <span class="fluidity-thumb-frame">
+                <img src="assets/screenshots/macos-analysis.webp" alt="" width="1600" height="988" loading="lazy" decoding="async" />
+              </span>
+              <span class="fluidity-thumb-label">macOS</span>
+              <span class="fluidity-thumb-meta">Liquid Glass</span>
+            </button>
+            <button type="button" class="fluidity-thumb" aria-label="Show Windows">
+              <span class="fluidity-thumb-frame">
+                <img src="assets/screenshots/windows-analysis.webp" alt="" width="1600" height="1000" loading="lazy" decoding="async" />
+              </span>
+              <span class="fluidity-thumb-label">Windows</span>
+              <span class="fluidity-thumb-meta">WinUI 3 · Mica</span>
+            </button>
+            <button type="button" class="fluidity-thumb" aria-label="Show Linux">
+              <span class="fluidity-thumb-frame">
+                <img src="assets/screenshots/linux-analysis.webp" alt="" width="1430" height="890" loading="lazy" decoding="async" />
+              </span>
+              <span class="fluidity-thumb-label">Linux</span>
+              <span class="fluidity-thumb-meta">GTK 4 · libadwaita</span>
+            </button>
+            <button type="button" class="fluidity-thumb" aria-label="Show iPad and iPhone Duo">
+              <span class="fluidity-thumb-frame">
+                <img src="assets/screenshots/duo-review.webp" alt="" width="1426" height="1003" loading="lazy" decoding="async" />
+              </span>
+              <span class="fluidity-thumb-label">iPad &amp; Duo</span>
+              <span class="fluidity-thumb-meta">Foldable · 13&Prime;</span>
+            </button>
+            <button type="button" class="fluidity-thumb" aria-label="Show iPhone">
+              <span class="fluidity-thumb-frame fluidity-thumb-frame-portrait">
+                <img src="assets/screenshots/iphone-analysis.webp" alt="" width="660" height="1434" loading="lazy" decoding="async" />
+              </span>
+              <span class="fluidity-thumb-label">iPhone</span>
+              <span class="fluidity-thumb-meta">iOS 27</span>
+            </button>
+            <button type="button" class="fluidity-thumb" aria-label="Show Android">
+              <span class="fluidity-thumb-frame">
+                <img src="assets/screenshots/android-tablet-review.webp" alt="" width="1600" height="900" loading="lazy" decoding="async" />
+              </span>
+              <span class="fluidity-thumb-label">Android</span>
+              <span class="fluidity-thumb-meta">Material 3</span>
+            </button>
+          </div>
         </div>
 
-        <p class="study-gallery-note">All screenshots above are unretouched captures from macOS 27.3, iPadOS 27.3, iOS 27.3, Android (tablet and phone running Material 3 Jetpack Compose), and Linux (GTK 4 / libadwaita). Native Windows (WinUI 3) captures will join this gallery once the desktop build completes visual QA.</p>
+        <!-- Click-to-Zoom Lightbox -->
+        <div class="fluidity-lightbox" id="fluidity-lightbox" role="dialog" aria-modal="true" aria-labelledby="fluidity-lb-title" hidden>
+          <div class="fluidity-lb-backdrop" aria-hidden="true"></div>
+          <div class="fluidity-lb-shell">
+            <div class="fluidity-lb-topbar">
+              <div class="fluidity-lb-heading">
+                <span class="fluidity-lb-platform" id="fluidity-lb-title"></span>
+                <span class="fluidity-lb-toolkit"></span>
+              </div>
+              <div class="fluidity-lb-actions">
+                <span class="fluidity-lb-counter" aria-live="polite"></span>
+                <button type="button" class="fluidity-lb-close" aria-label="Close zoomed view">&times;</button>
+              </div>
+            </div>
+            <div class="fluidity-lb-stage">
+              <button type="button" class="fluidity-lb-nav fluidity-lb-prev" aria-label="Previous screenshot">
+                <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true">
+                  <path d="M12.5 4.5L7 10l5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+              </button>
+              <img class="fluidity-lb-img" src="assets/screenshots/macos-analysis.webp" alt="" />
+              <button type="button" class="fluidity-lb-nav fluidity-lb-next" aria-label="Next screenshot">
+                <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true">
+                  <path d="M7.5 4.5L13 10l-5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+              </button>
+            </div>
+            <p class="fluidity-lb-caption"></p>
+          </div>
+        </div>
+
+        <p class="study-gallery-note">All screenshots above are unretouched captures from macOS 27.3, Windows 11 (WinUI 3 / Mica), Linux (GTK 4 / libadwaita), iPadOS 27.3, iOS 27.3 (including iPhone Duo), and Android (tablet and phone running Material 3 Jetpack Compose). Every platform renders natively from the same shared SwiftUI codebase via <a href="https://github.com/vindhyadatascience/TepUI" rel="external">TepUI</a>.</p>
       </div>
     </div>
   </section>
