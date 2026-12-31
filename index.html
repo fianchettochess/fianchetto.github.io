@@ -361,12 +361,12 @@
           <div class="study-feature-entry">
             <span class="study-feature-num">08</span>
             <h3 class="study-feature-title">Sync &amp; Portable Backups</h3>
-            <p class="study-feature-body">Keep Apple devices in sync through your private iCloud container, or sync directly over your local Wi‑Fi between Apple, Windows, Android, and Linux. Export open JSON backups or share Study Packs anytime.</p>
+            <p class="study-feature-body">Keep Apple devices in sync through your private iCloud container, or sync directly over your local Wi‑Fi between Apple, Windows, and Android (with Linux LAN sync on the roadmap). Export open JSON backups or share Study Packs anytime.</p>
           </div>
           <div class="study-feature-entry">
             <span class="study-feature-num">09</span>
             <h3 class="study-feature-title">Native Everywhere</h3>
-            <p class="study-feature-body">All six platforms share one Swift core (<code>FianchettoKit</code>) and one SwiftUI app codebase powered by <a href="https://github.com/vindhyadatascience/TepUI" rel="external">TepUI</a>, rendering natively with SwiftUI on Apple, Jetpack Compose on Android, WinUI 3 on Windows, and GTK 4 / libadwaita on Linux—with keyboard shortcuts, voice moves, and screen-reader support.</p>
+            <p class="study-feature-body">All six platforms share one Swift core (<code>FianchettoKit</code>) and one SwiftUI app codebase powered by <a href="https://github.com/vindhyadatascience/TepUI" rel="external">TepUI</a>, rendering natively with SwiftUI on Apple, Jetpack Compose on Android, WinUI 3 on Windows, and GTK 4 / libadwaita on Linux—with keyboard shortcuts, screen-reader support, and voice moves on Apple, Windows, and Android (Linux voice input on the roadmap).</p>
           </div>
         </div>
       </div>
@@ -482,9 +482,38 @@
           </div>
         </div>
 
-        <p style="margin-top:2rem;">Every version of Fianchetto runs the same Swift core (<code>FianchettoKit</code>) and shared SwiftUI codebase via <a href="https://github.com/vindhyadatascience/TepUI" rel="external">TepUI</a>, so annotations, drill schedules, repertoires, stats, and backups behave the same everywhere — and your library syncs cleanly between devices over local Wi‑Fi.</p>
-        <p>The Apple apps (macOS, iPadOS, iOS) lead the way, with Windows (WinUI 3), Android (Jetpack Compose), and Linux (GTK 4 / libadwaita) built from the same SwiftUI views and actively closing in on full parity — including all three engines, training drills, repertoires, and Bluetooth chessboards.</p>
-        <p>A handful of platform services stay Apple-only (iCloud sync and Game Center), while encrypted local Wi‑Fi sync, Nearby Play, and portable backups bridge across platforms.</p>
+        <p style="margin-top:2rem;">Every version of Fianchetto runs the same Swift core (<code>FianchettoKit</code>) and shared SwiftUI codebase via <a href="https://github.com/vindhyadatascience/TepUI" rel="external">TepUI</a>, so annotations, drill schedules, repertoires, stats, and backups behave the same everywhere — and your library syncs cleanly between Apple, Windows, and Android devices over local Wi‑Fi (with Linux LAN sync on the roadmap).</p>
+        <p>The Apple apps (macOS, iPadOS, iOS) lead the way, with Windows (WinUI 3), Android (Jetpack Compose), and Linux (GTK 4 / libadwaita) built from the same SwiftUI views. All three engines, training drills, repertoires, and open backups already run on all four platform families, while Bluetooth chessboards, Nearby Play, and voice moves are live on Apple, Windows, and Android.</p>
+        <p>A handful of ecosystem services remain platform-native (iCloud sync, Game Center, Widgets, Spotlight, and Handoff on Apple; Play Asset Delivery and Android Auto Backup on Android), while encrypted local Wi‑Fi sync, Nearby Play, and portable backups bridge across platforms.</p>
+
+        <div class="study-engines-grid" style="margin-top:2rem;" aria-label="Platform parity overview">
+          <div class="study-engine-entry">
+            <span class="study-engine-badge badge-sf">All 4 Platforms</span>
+            <h3 class="study-engine-title">Shared Core</h3>
+            <ul class="study-engine-specs">
+              <li><strong>Engines:</strong> Stockfish 19, Maia 3 (Core ML / ONNX) &amp; Reckless</li>
+              <li><strong>Study:</strong> Analysis, consensus review, Chess960, repertoire &amp; all trainers</li>
+              <li><strong>Data:</strong> SQLite library, stats, Study Packs, HTML/PGN &amp; open JSON backups</li>
+            </ul>
+          </div>
+          <div class="study-engine-entry">
+            <span class="study-engine-badge badge-maia">OS-Native</span>
+            <h3 class="study-engine-title">Ecosystem Services</h3>
+            <ul class="study-engine-specs">
+              <li><strong>Apple:</strong> iCloud sync, Game Center, Widgets, Live Activities, Spotlight, Shortcuts &amp; Handoff</li>
+              <li><strong>Android:</strong> Play Asset Delivery, Auto Backup &amp; share intents</li>
+              <li><strong>Apple · Win · Android:</strong> Local Wi‑Fi Sync, BLE e-boards, Nearby Play &amp; voice moves</li>
+            </ul>
+          </div>
+          <div class="study-engine-entry">
+            <span class="study-engine-badge badge-reck">Roadmap</span>
+            <h3 class="study-engine-title">Closing the Gaps</h3>
+            <ul class="study-engine-specs">
+              <li><strong>Linux:</strong> Local Wi‑Fi Sync, BlueZ e-boards &amp; Nearby Play, voice moves &amp; <code>libsecret</code> vault</li>
+              <li><strong>Cross-platform:</strong> LAN club live broadcast, scoresheet OCR &amp; desktop review reminders</li>
+            </ul>
+          </div>
+        </div>
 
         <div class="study-oss-band" id="beta">
           <div>
